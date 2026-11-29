@@ -1,10 +1,10 @@
 # tf-57 Jim Simons: el matemático que le ganó a todos
-Tipo: historia. Duración objetivo: 50 a 60 s. Estado: correcciones del juez aplicadas y gancho y remate en tono picante (2026-11-29); vuelve al juez antes de grabar.
+Tipo: historia. Duración objetivo: 50 a 60 s. Estado: aprobado por el juez con tono picante (2026-11-29); falta voz.
 
 ## Texto (voz)
 | # | Voz |
 |---|---|
-| 1 | Para muchos, el mejor inversor de la historia no sabía nada de empresas. Era matemático: el nerd que no iba a las fiestas y terminó más rico que todos los facheros. |
+| 1 | Para muchos, el mejor inversor de la historia no sabía nada de empresas. Era matemático: el típico nerd que terminó más rico que todos los facheros. |
 | 2 | Jim Simons descifraba códigos para el gobierno de Estados Unidos durante la Guerra Fría, y después dirigió un departamento de matemática. |
 | 3 | A los 40 años dejó la universidad para probar una idea: que en los precios hay patrones que una persona no ve, pero una computadora sí. |
 | 4 | No contrató gente de Wall Street. Contrató físicos, matemáticos y especialistas en reconocer la voz. |
