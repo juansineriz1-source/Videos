@@ -1,5 +1,5 @@
 # tf-58 Ivar Kreuger: el rey de los fósforos
-Tipo: historia. Duración objetivo: 50 a 60 s. Estado: aprobado por el juez (2026-11-16), sin cambios de voz.
+Tipo: historia. Duración objetivo: 50 a 60 s. Estado: correcciones del juez aplicadas y gancho y remate en tono picante (2026-11-29); vuelve al juez antes de grabar.
 
 ## Texto (voz)
 | # | Voz |
@@ -11,7 +11,7 @@ Tipo: historia. Duración objetivo: 50 a 60 s. Estado: aprobado por el juez (202
 | 5 | El problema es que muchas veces pagaba los dividendos con la plata de los inversores nuevos. |
 | 6 | Con la crisis de 1929 se quedó sin crédito. En marzo de 1932 lo encontraron muerto en París. |
 | 7 | Después aparecieron bonos del gobierno italiano falsificados por él mismo, por millones. |
-| 8 | Ya sabés que un dividendo demasiado alto y un negocio que nadie entiende son dos señales que conviene mirar. |
+| 8 | Ya sabés: un dividendo demasiado alto es como el que en la primera cita ya te promete casamiento. Conviene preguntar de dónde saca tanto. |
 
 ## Visuales sugeridos (estilo Matriz)
 Archivo: caja de fósforos, fósforo encendiéndose (banco de recortes, B&N); mapa de puntos con países; flujo: préstamo al país, monopolio, acciones, dividendos; sello FALSIFICADO; fecha 1932.
