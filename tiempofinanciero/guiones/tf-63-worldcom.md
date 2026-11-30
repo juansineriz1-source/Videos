@@ -1,5 +1,5 @@
 # tf-63 WorldCom: el fraude de 11 mil millones
-Tipo: historia. Duración objetivo: 50 a 60 s. Estado: correcciones del juez aplicadas y gancho y remate en tono picante (2026-11-30); vuelve al juez antes de grabar.
+Tipo: historia. Duración objetivo: 50 a 60 s. Estado: aprobado por el juez con tono picante (2026-11-30); falta voz.
 
 ## Texto (voz)
 | # | Voz |
