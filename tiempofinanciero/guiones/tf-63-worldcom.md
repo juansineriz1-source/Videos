@@ -1,5 +1,5 @@
 # tf-63 WorldCom: el fraude de 11 mil millones
-Tipo: historia. Duración objetivo: 50 a 60 s. Estado: aprobado por el juez (2026-11-16), sin cambios de voz.
+Tipo: historia. Duración objetivo: 50 a 60 s. Estado: correcciones del juez aplicadas y gancho y remate en tono picante (2026-11-30); vuelve al juez antes de grabar.
 
 ## Texto (voz)
 | # | Voz |
@@ -12,7 +12,7 @@ Tipo: historia. Duración objetivo: 50 a 60 s. Estado: aprobado por el juez (202
 | 6 | En julio de 2002, WorldCom presentó la quiebra más grande de la historia de Estados Unidos hasta ese momento. |
 | 7 | Su jefe, Bernie Ebbers, fue condenado a 25 años de prisión. |
 | 8 | Miles de empleados perdieron el trabajo y los ahorros que tenían en acciones de la empresa. |
-| 9 | Ya sabés que tener todos los ahorros en la empresa donde trabajás es duplicar el riesgo. |
+| 9 | Ya sabés: tener todos los ahorros en la empresa donde trabajás es como irte de vacaciones con tu jefe. Si sale mal, perdés todo junto. |
 
 ## Visuales sugeridos (estilo Matriz)
 Flujo: gasto corriente pasa a 'inversión' y la pérdida se vuelve ganancia; barras 3.800 M y 11.000 M; línea de la acción de 64 dólares a centavos; sello QUIEBRA 2002.

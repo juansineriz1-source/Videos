@@ -1,5 +1,5 @@
 # tf-62 Parmalat: el agujero de la leche
-Tipo: historia. Duración objetivo: 50 a 60 s. Estado: aprobado por el juez (2026-11-16), sin cambios de voz.
+Tipo: historia. Duración objetivo: 50 a 60 s. Estado: correcciones del juez aplicadas y gancho y remate en tono picante (2026-11-30); vuelve al juez antes de grabar.
 
 ## Texto (voz)
 | # | Voz |
@@ -12,7 +12,7 @@ Tipo: historia. Duración objetivo: 50 a 60 s. Estado: aprobado por el juez (202
 | 6 | El documento era falso. Lo habían armado con una tijera, un escáner y un fax. |
 | 7 | La empresa quebró en días. El fundador, Calisto Tanzi, terminó condenado a prisión. |
 | 8 | Lo llamaron el Enron europeo. |
-| 9 | Ya sabés que cuando una empresa dice que le sobra plata pero no paga, hay algo que no cierra. |
+| 9 | Ya sabés: la empresa que dice que le sobra plata pero no paga es como el que en el boliche dice que la tiene re clara y te pide que pagues vos la vuelta. |
 
 ## Visuales sugeridos (estilo Matriz)
 Archivo de vaso de leche y línea de envasado (banco de recortes, B&N); número 14.000 M de euros; documento tipográfico con sello FALSO; flujo: tijera, escáner, fax.
