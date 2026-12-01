@@ -1,5 +1,5 @@
 # tf-113 Noviembre, el mes para olvidar
-Tipo: noticia del día (martes 2026-12-01, informativo de las 10:00, sobre el cierre de noviembre y la rueda del lunes 30/11), una noticia. Duración objetivo: 40 s (máximo 58). Estado: guion aprobado por el juez (2026-12-01). Primer informativo con tono picante.
+Tipo: noticia del día (martes 2026-12-01, informativo de las 10:00, sobre el cierre de noviembre y la rueda del lunes 30/11), una noticia. Duración objetivo: 40 s (máximo 58). Estado: guion y video aprobados por el juez (2026-12-01), programado 10:00. Primer informativo con tono picante.
 
 ## Texto (voz) y visuales
 | # | Voz | Visual |
