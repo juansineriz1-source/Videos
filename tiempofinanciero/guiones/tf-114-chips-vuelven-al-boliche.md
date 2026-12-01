@@ -1,5 +1,5 @@
 # tf-114 Los chips volvieron al boliche
-Tipo: noticia del día (martes 2026-12-01, informativo de las 19:00, sobre el cierre del martes), una noticia. Duración objetivo: 38 s (máximo 58). Estado: guion aprobado por el juez (2026-12-01).
+Tipo: noticia del día (martes 2026-12-01, informativo de las 19:00, sobre el cierre del martes), una noticia. Duración objetivo: 38 s (máximo 58). Estado: guion y video aprobados por el juez (2026-12-01), programado 19:00.
 
 ## Texto (voz) y visuales
 | # | Voz | Visual |
