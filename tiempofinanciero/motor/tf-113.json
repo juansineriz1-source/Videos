@@ -1,0 +1,224 @@
+{
+ "voz": "voz-tf113.wav",
+ "palabras": "voz-tf113.json",
+ "tempo": 1.21,
+ "cierre": 1.8,
+ "portada": {
+  "g": "portada",
+  "pos": "50% 50%",
+  "k": "LA NOTICIA DEL DÍA",
+  "img": "img/fr-bacb-tf-010.jpg",
+  "h": "Noviembre, <b>para olvidar</b>",
+  "sub": "Una mala primera cita"
+ },
+ "segs": [
+  {
+   "txt": "Noviembre fue para el mercado argentino como una mala primera cita: arrancó con ilusión, terminó en el piso y la cuenta la pagaste vos.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/buenos-aires-city-bcra/tf-002.mp4@1",
+      "k": "Noviembre",
+      "h": "Una mala <i>primera cita</i>",
+      "cred": "Archivo · Buenos Aires Walks 4K",
+      "pie": "Microcentro porteño (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/buenos-aires-city-bcra/tf-010.mp4@1",
+      "k": "Mercado argentino",
+      "h": "Terminó <i>en el piso</i>",
+      "cred": "Archivo · Traveling Kangaroo",
+      "pie": "Casa Rosada (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "El riesgo país subió más de 20 por ciento en el mes. La semana pasada llegó a pasar los 1.100 puntos, y el lunes cerró cerca de 990.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Riesgo país: subió más de 20 % en noviembre",
+      "num": "+20 %",
+      "color": "roj",
+      "en": 0.1,
+      "h": "En <i>un mes</i>",
+      "src": "Fuente: Infobae y Total News (con Ámbito)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "lista",
+      "k": "Riesgo país",
+      "h": "Del pico <i>al cierre</i>",
+      "items": [
+       {
+        "t": "Semana pasada",
+        "en": 0.15,
+        "r": "más de 1.100",
+        "hi": true
+       },
+       {
+        "t": "Lunes 30/11",
+        "en": 0.75,
+        "r": "cerca de 990"
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "El Merval perdió más de 12 por ciento en dólares en noviembre. Y los bonos en dólares también terminaron el mes en baja.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Merval en dólares: perdió más de 12 % en noviembre",
+      "num": "-12 %",
+      "color": "roj",
+      "en": 0.1,
+      "h": "Merval",
+      "src": "Fuente: Infobae y Total News (con Ámbito)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/buenos-aires-city-bcra/tf-040.mp4@1",
+      "k": "Bonos en dólares",
+      "h": "También <i>en baja</i>",
+      "cred": "Archivo · Banco Central de la República Argentina",
+      "pie": "Banco Central (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "El lunes hubo rebote: con Wall Street en alza, YPF y Galicia subieron 4 por ciento en Nueva York.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "barras",
+      "k": "Lunes 30/11 en Nueva York",
+      "h": "Hubo <i>rebote</i>",
+      "bars": [
+       {
+        "label": "YPF",
+        "v": 4.0,
+        "txt": "+4,0 %",
+        "color": "gr",
+        "en": 0.15
+       },
+       {
+        "label": "Galicia",
+        "v": 4.0,
+        "txt": "+4,0 %",
+        "color": "gr",
+        "en": 0.65
+       }
+      ],
+      "src": "Fuente: Yahoo Finance e Infobae"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/wall-street-nyse/tf-022.mp4@1",
+      "k": "Wall Street",
+      "h": "En <i>alza</i>",
+      "cred": "Archivo · 10K Steps",
+      "pie": "Wall Street (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Pero el riesgo país, en vez de bajar, terminó el día en suba.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "lista",
+      "k": "Riesgo país",
+      "h": "Pero <i>subió</i>",
+      "items": [
+       {
+        "t": "Viernes 27/11",
+        "en": 0.15,
+        "r": "960"
+       },
+       {
+        "t": "Lunes 30/11",
+        "en": 0.75,
+        "r": "985 a 993 según la fuente",
+        "hi": true
+       }
+      ]
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/buenos-aires-city-bcra/tf-015.mp4@1",
+      "k": "En vez de bajar",
+      "h": "Terminó <i>en suba</i>",
+      "cred": "Archivo · Drone Shot",
+      "pie": "Obelisco (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ya sabés: un rebote no es una reconciliación. Que te escriba un lunes no quiere decir que vuelva.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/buenos-aires-city-bcra/tf-020.mp4@1",
+      "k": "Ya sabés",
+      "h": "Un rebote <i>no es reconciliación</i>",
+      "cred": "Archivo · Drone Shot",
+      "pie": "Avenida 9 de Julio (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "remate",
+      "big": "Que escriba no es que vuelva",
+      "color": "roj",
+      "en": 0.15
+     }
+    ]
+   ]
+  }
+ ]
+}
