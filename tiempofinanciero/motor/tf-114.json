@@ -1,0 +1,254 @@
+{
+ "voz": "voz-tf114.wav",
+ "palabras": "voz-tf114.json",
+ "tempo": 1.21,
+ "cierre": 1.8,
+ "portada": {
+  "g": "portada",
+  "pos": "50% 50%",
+  "k": "LA NOTICIA DEL DÍA",
+  "img": "img/fr-nw-007.jpg",
+  "h": "Los chips <b>volvieron</b>",
+  "sub": "Después de la resaca"
+ },
+ "segs": [
+  {
+   "txt": "Después de la resaca de noviembre, los chips de Wall Street volvieron al boliche.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/nw-007.mp4@1",
+      "k": "Martes 1/12",
+      "h": "Después de la <i>resaca</i>",
+      "cred": "Video: Pixabay · motion5",
+      "pie": "Luces (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/cripto/tf-009.mp4@1",
+      "k": "Los chips",
+      "h": "Volvieron <i>al boliche</i>",
+      "cred": "Archivo · 海視蜃樓",
+      "pie": "Placas de video (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Este martes, el índice de semiconductores de Filadelfia subió casi 5 por ciento.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Índice de semiconductores de Filadelfia (SOX), martes 1/12",
+      "num": "+4,7 %",
+      "color": "gr",
+      "en": 0.1,
+      "h": "En <i>un día</i>",
+      "src": "Fuente: Yahoo Finance; DolarHoy y StockTitan"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/empresas-tech/px-007.mp4@1",
+      "k": "Semiconductores",
+      "h": "En <i>alza</i>",
+      "cred": "Video: Pixabay · vijayrajesh",
+      "pie": "Centro de datos (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "AMD ganó más de 8 por ciento, Broadcom más de 5 y Nvidia casi 3.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "barras",
+      "k": "Cierre del martes 1/12",
+      "h": "Los chips <i>en verde</i>",
+      "bars": [
+       {
+        "label": "AMD",
+        "v": 8.4,
+        "txt": "+8,4 %",
+        "color": "gr",
+        "en": 0.15
+       },
+       {
+        "label": "Broadcom",
+        "v": 5.4,
+        "txt": "+5,4 %",
+        "color": "gr",
+        "en": 0.4
+       },
+       {
+        "label": "Nvidia",
+        "v": 2.7,
+        "txt": "+2,7 %",
+        "color": "gr",
+        "en": 0.65
+       }
+      ],
+      "src": "Fuente: Yahoo Finance; DolarHoy, StockTitan y TickerSpark"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/wall-street-nyse/tf-024.mp4@1",
+      "k": "Wall Street",
+      "h": "Día <i>verde</i>",
+      "cred": "Archivo · 10K Steps",
+      "pie": "Distrito financiero de Nueva York (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "El Nasdaq subió 1,3 por ciento y el S&P 500, 0,8.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "barras",
+      "k": "Cierre del martes 1/12",
+      "h": "Los <i>índices</i>",
+      "bars": [
+       {
+        "label": "Nasdaq",
+        "v": 1.3,
+        "txt": "+1,3 %",
+        "color": "gr",
+        "en": 0.15
+       },
+       {
+        "label": "S&P 500",
+        "v": 0.8,
+        "txt": "+0,8 %",
+        "color": "gr",
+        "en": 0.65
+       }
+      ],
+      "src": "Fuente: Yahoo Finance y DolarHoy"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/wall-street-nyse/tf-031.mp4@1",
+      "k": "Nasdaq y S&P 500",
+      "h": "También <i>suben</i>",
+      "cred": "Archivo · Abdul Afram",
+      "pie": "Broadway, Nueva York (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Pero ojo: Nvidia todavía está un tercio abajo de su máximo de octubre. Y la tasa del bono a 10 años de Estados Unidos volvió a pasar el 5 por ciento.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "linea",
+      "k": "Nvidia, US$ por acción",
+      "h": "Un tercio <i>abajo</i>",
+      "series": [
+       {
+        "pts": [
+         239.24,
+         214.13,
+         210.96,
+         204.64,
+         186.64,
+         162.85,
+         125.53,
+         150.49,
+         152.55,
+         156.67
+        ],
+        "label": "US$",
+        "color": "roj",
+        "fmt": false
+       }
+      ],
+      "xl": [
+       "máx. 6/10",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "mar 1/12"
+      ],
+      "src": "Fuente: Yahoo Finance y La República"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Tasa del bono a 10 años de EE.UU., martes 1/12",
+      "num": "5,05 %",
+      "color": "roj",
+      "en": 0.1,
+      "h": "Pero <i>ojo</i>",
+      "src": "Fuente: Yahoo Finance y DolarHoy"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ya sabés: una buena noche no borra un mes de excesos.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/x-070.mp4@1",
+      "k": "Ya sabés",
+      "h": "Una buena noche",
+      "cred": "Archivo · Drone Snap",
+      "pie": "Ciudad de noche (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "remate",
+      "big": "No borra un mes de excesos",
+      "color": "roj",
+      "en": 0.15
+     }
+    ]
+   ]
+  }
+ ]
+}

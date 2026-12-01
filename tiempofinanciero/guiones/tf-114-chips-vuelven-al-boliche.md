@@ -1,5 +1,5 @@
 # tf-114 Los chips volvieron al boliche
-Tipo: noticia del día (martes 2026-12-01, informativo de las 19:00, sobre el cierre del martes), una noticia. Duración objetivo: 38 s (máximo 58). Estado: guion para el juez (2026-12-01).
+Tipo: noticia del día (martes 2026-12-01, informativo de las 19:00, sobre el cierre del martes), una noticia. Duración objetivo: 38 s (máximo 58). Estado: guion aprobado por el juez (2026-12-01).
 
 ## Texto (voz) y visuales
 | # | Voz | Visual |
@@ -7,8 +7,8 @@ Tipo: noticia del día (martes 2026-12-01, informativo de las 19:00, sobre el ci
 | 1 | Después de la resaca de noviembre, los chips de Wall Street volvieron al boliche. | Gancho + clip de chip |
 | 2 | Este martes, el índice de semiconductores de Filadelfia subió casi 5 por ciento. | Dato +4,7 % (SOX) |
 | 3 | AMD ganó más de 8 por ciento, Broadcom más de 5 y Nvidia casi 3. | Barras verdes |
-| 4 | El Nasdaq subió 1,3 por ciento y el S&P 500, casi 1. | Barras índices |
-| 5 | Pero ojo: Nvidia todavía está un tercio abajo de su máximo de octubre. Y la tasa del bono a 10 años de Estados Unidos volvió a pasar el 5 por ciento. | Línea Nvidia 239 → 157 + dato 5,05 % |
+| 4 | El Nasdaq subió 1,3 por ciento y el S&P 500, 0,8. | Barras índices |
+| 5 | Pero ojo: Nvidia todavía está un tercio abajo de su máximo de octubre. Y la tasa del bono a 10 años de Estados Unidos volvió a pasar el 5 por ciento. | Línea Nvidia (máximo 6/10 y cierres semanales, Yahoo) + dato 5,05 % |
 | 6 | Ya sabés: una buena noche no borra un mes de excesos. | Remate + cierre de marca |
 
 ## Caption
