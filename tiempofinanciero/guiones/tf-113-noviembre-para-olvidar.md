@@ -1,11 +1,11 @@
 # tf-113 Noviembre, el mes para olvidar
-Tipo: noticia del día (martes 2026-12-01, informativo de las 10:00, sobre el cierre de noviembre y la rueda del lunes 30/11), una noticia. Duración objetivo: 40 s (máximo 58). Estado: guion para el juez (2026-12-01). Primer informativo con tono picante.
+Tipo: noticia del día (martes 2026-12-01, informativo de las 10:00, sobre el cierre de noviembre y la rueda del lunes 30/11), una noticia. Duración objetivo: 40 s (máximo 58). Estado: guion aprobado por el juez (2026-12-01). Primer informativo con tono picante.
 
 ## Texto (voz) y visuales
 | # | Voz | Visual |
 |---|---|---|
 | 1 | Noviembre fue para el mercado argentino como una mala primera cita: arrancó con ilusión, terminó en el piso y la cuenta la pagaste vos. | Gancho + toma de la City |
-| 2 | El riesgo país subió más de 20 por ciento en el mes. La semana pasada pasó los 1.100 puntos, y el lunes cerró cerca de 990. | Dato +20 % / línea del riesgo país |
+| 2 | El riesgo país subió más de 20 por ciento en el mes. La semana pasada llegó a pasar los 1.100 puntos, y el lunes cerró cerca de 990. | Dato +20 % / línea del riesgo país |
 | 3 | El Merval perdió más de 12 por ciento en dólares en noviembre. Y los bonos en dólares también terminaron el mes en baja. | Barras en rojo: Merval en dólares, bonos |
 | 4 | El lunes hubo rebote: con Wall Street en alza, YPF y Galicia subieron 4 por ciento en Nueva York. | Barras verdes YPF +4,0 / Galicia +4,0 |
 | 5 | Pero el riesgo país, en vez de bajar, terminó el día en suba. | Dato riesgo país en suba el 30/11 |
