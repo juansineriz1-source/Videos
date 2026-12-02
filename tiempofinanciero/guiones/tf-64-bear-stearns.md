@@ -1,5 +1,5 @@
 # tf-64 Bear Stearns: de 170 dólares a 2
-Tipo: historia. Duración objetivo: 50 a 60 s. Estado: correcciones del juez aplicadas y tono picante (2026-12-02); falta revisión del juez del texto nuevo antes de grabar.
+Tipo: historia. Duración objetivo: 50 a 60 s. Estado: aprobado por el juez con tono picante (2026-12-02); falta voz.
 
 ## Texto (voz)
 | # | Voz |
