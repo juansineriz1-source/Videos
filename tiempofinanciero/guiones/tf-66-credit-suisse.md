@@ -1,17 +1,17 @@
 # tf-66 Credit Suisse: 167 años y un fin de semana
-Tipo: historia. Duración objetivo: 50 a 60 s. Estado: aprobado por el juez (2026-11-16), sin cambios de voz.
+Tipo: historia. Duración objetivo: 50 a 60 s. Estado: aprobado por el juez con tono picante (2026-12-03); falta voz.
 
 ## Texto (voz)
 | # | Voz |
 |---|---|
-| 1 | Un banco suizo fundado en 1856 desapareció en un fin de semana. |
+| 1 | Un banco suizo fundado en 1856 tuvo que ser vendido de apuro en un solo fin de semana. Como un casamiento de 167 años que se termina con un mensaje un domingo a la noche. |
 | 2 | Credit Suisse había sobrevivido a dos guerras mundiales y a todas las crisis. Pero venía de años de escándalos y pérdidas. |
 | 3 | En 2021 perdió más de 5 mil millones de dólares con un solo cliente, que se fundió. |
 | 4 | Los clientes empezaron a irse. A fines de 2022 retiraron más de 100 mil millones de francos en tres meses. |
 | 5 | En marzo de 2023, con los bancos de Estados Unidos temblando, la desconfianza se volvió corrida. |
 | 6 | El gobierno suizo obligó a su rival, UBS, a comprarlo. Precio: 3 mil millones de francos. El viernes anterior valía más del doble. |
 | 7 | Y hubo otro golpe: unos bonos por 16 mil millones de francos quedaron directamente en cero. |
-| 8 | Ya sabés que suizo no quiere decir seguro. Y que un bono que paga más, paga más por algo. |
+| 8 | Ya sabés: suizo no quiere decir seguro. Y un bono que paga más, paga más por algo, como el cuñado que te ofrece el doble de interés si le prestás. |
 
 ## Visuales sugeridos (estilo Matriz)
 Línea de tiempo 1856-2023; línea de la acción en caída de varios años; número 3.000 M de francos; sello BONOS EN CERO 16.000 M; archivo de Zúrich o de fachadas de bancos (banco de recortes).
