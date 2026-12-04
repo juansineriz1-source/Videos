@@ -1,5 +1,5 @@
 # tf-116 Bitcoin se asustó con la IA
-Tipo: noticia del día (jueves 2026-12-03, pedido de juan: "lo que pasó con la IA y Bitcoin", sale hoy). Duración objetivo: 40 s (máximo 58). Estado: corregido según el juez (2026-12-03), para aprobar.
+Tipo: noticia del día (jueves 2026-12-03, pedido de juan: "lo que pasó con la IA y Bitcoin", sale hoy). Duración objetivo: 40 s (máximo 58). Estado: aprobado por el juez; publicado 2026-12-04 13:28 (voz Piper, ok de juan).
 Voz: voz IA gratis local (Piper, es_AR "daniela"), porque HeyGen no tiene cupo hasta el 31/12 y Edge no conecta desde la nube.
 
 ## Texto (voz) y visuales
