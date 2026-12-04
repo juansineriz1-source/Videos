@@ -1,0 +1,197 @@
+{
+ "voz": "voz-tf117.wav",
+ "palabras": "voz-tf117.json",
+ "tempo": 1.21,
+ "cierre": 1.8,
+ "portada": {
+  "g": "portada",
+  "pos": "50% 50%",
+  "k": "LA NOTICIA DEL DÍA",
+  "img": "img/fr-wsn-tf-027.jpg",
+  "h": "El empleo llegó <b>sin nada</b>",
+  "sub": "Noviembre en Estados Unidos"
+ },
+ "segs": [
+  {
+   "txt": "Wall Street esperaba que el empleo de Estados Unidos llegara a la fiesta con 80 mil puestos nuevos. Llegó con las manos vacías.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/wall-street-nyse/tf-027.mp4@1",
+      "k": "Empleo en EE.UU.",
+      "h": "La <i>fiesta</i>",
+      "cred": "Archivo · 10K Steps",
+      "pie": "Bajo Manhattan (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/oficinas-traders/tf-004.mp4@1",
+      "k": "Se esperaban 80 mil",
+      "h": "Llegó con las <i>manos vacías</i>",
+      "cred": "Archivo · Epic Cinematic",
+      "pie": "Oficina (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "En noviembre, la economía de Estados Unidos prácticamente no creó empleo: perdió unos 6 mil, según el informe oficial de este viernes.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Empleos no agrícolas en noviembre (dato preliminar)",
+      "num": "-6.000",
+      "color": "roj",
+      "en": 0.1,
+      "h": "Casi <i>sin cambios</i>",
+      "src": "Fuente: informe oficial de empleo (BLS), viernes 4/12/2026"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/wall-street-nyse/tf-028.mp4@1",
+      "k": "Noviembre",
+      "h": "Prácticamente <i>sin empleo nuevo</i>",
+      "cred": "Archivo · 10K Steps",
+      "pie": "Nueva York (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Los analistas esperaban, en promedio, unos 80 mil.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "lista",
+      "k": "Empleos en noviembre",
+      "h": "Lo <i>esperado</i> y lo real",
+      "items": [
+       {
+        "t": "Esperado",
+        "en": 0.15,
+        "r": "~80 mil (consenso de analistas)"
+       },
+       {
+        "t": "Dato",
+        "en": 0.75,
+        "r": "-6 mil (preliminar)",
+        "hi": true
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "La tasa de desempleo quedó en 4 por ciento, apenas abajo del 4,1 de octubre.",
+   "vis": [
+    [
+     "g",
+     2,
+     {
+      "g": "lista",
+      "k": "Tasa de desempleo",
+      "h": "Apenas <i>abajo</i>",
+      "items": [
+       {
+        "t": "Octubre",
+        "en": 0.15,
+        "r": "4,1 %"
+       },
+       {
+        "t": "Noviembre",
+        "en": 0.75,
+        "r": "4,0 %",
+        "hi": true
+       }
+      ]
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/wall-street-nyse/tf-032.mp4@1",
+      "k": "Desempleo",
+      "h": "4 <i>por ciento</i>",
+      "cred": "Archivo · Abdul Afram",
+      "pie": "Nueva York (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "¿Por qué importa? Porque la Reserva Federal se reúne la semana que viene, y el empleo es uno de los datos clave que mira para decidir qué hace con la tasa.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/bancos-centrales-fed/tf-007.mp4@1",
+      "k": "Reserva Federal",
+      "h": "Se reúne <i>el 8 y 9/12</i>",
+      "cred": "Archivo · Elevated News",
+      "pie": "Sede de la Reserva Federal, Washington (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/oficinas-traders/tf-008.mp4@1",
+      "k": "El empleo",
+      "h": "Un dato <i>clave</i>",
+      "cred": "Archivo · Epic Cinematic",
+      "pie": "Analista (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ya sabés: en economía, como en una fiesta, no importa cuánto prometés llevar, sino con cuánto llegás.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/wall-street-nyse/tf-033.mp4@1",
+      "k": "Ya sabés",
+      "h": "No importa cuánto <i>prometés</i>",
+      "cred": "Archivo · Abdul Afram",
+      "pie": "Broadway, Nueva York (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "remate",
+      "big": "Sino con cuánto llegás",
+      "color": "roj",
+      "en": 0.15
+     }
+    ]
+   ]
+  }
+ ]
+}
