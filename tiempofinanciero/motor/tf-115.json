@@ -1,0 +1,274 @@
+{
+ "voz": "voz-tf115.wav",
+ "palabras": "voz-tf115.json",
+ "tempo": 1.21,
+ "cierre": 1.8,
+ "portada": {
+  "g": "portada",
+  "pos": "50% 50%",
+  "k": "LA NOTICIA DEL DÍA",
+  "img": "img/fr-x-173.jpg",
+  "h": "Adiós a <b>Warren Buffett</b>",
+  "sub": "El Oráculo de Omaha, 1930-2026"
+ },
+ "segs": [
+  {
+   "txt": "Murió Warren Buffett, el inversor más famoso del mundo. Tenía 96 años.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/x-173.mp4@1",
+      "k": "Murió Warren Buffett",
+      "h": "El Oráculo <i>de Omaha</i>",
+      "cred": "Archivo · TAPP Channel",
+      "pie": "Omaha, Nebraska (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Lo anunció el martes Berkshire Hathaway, la empresa que construyó durante sesenta años.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Berkshire Hathaway lo anunció el martes 1/12/2026",
+      "num": "96 años",
+      "color": "bl",
+      "en": 0.1,
+      "h": "Hasta <i>siempre</i>",
+      "src": "Fuente: Berkshire Hathaway vía Fox Business e Infobae"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/wall-street-nyse/tf-002.mp4@1",
+      "k": "Berkshire Hathaway",
+      "h": "Sesenta años <i>al mando</i>",
+      "cred": "Archivo · Brian's Eye In The Sky",
+      "pie": "Bolsa de Nueva York (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Nació en Omaha en 1930 y compró su primera acción a los 11 años.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "lista",
+      "k": "Warren Buffett",
+      "h": "Empezó <i>de chico</i>",
+      "items": [
+       {
+        "t": "1930",
+        "en": 0.15,
+        "r": "Nace en Omaha"
+       },
+       {
+        "t": "1941",
+        "en": 0.75,
+        "r": "Primera acción, a los 11 años",
+        "hi": true
+       }
+      ]
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/archivo-historico/tf-034.mp4@1",
+      "k": "1941",
+      "h": "Su primera <i>acción</i>",
+      "cred": "Archivo · skip@avgeeks.com",
+      "pie": "Oficina de bolsa, 1941 (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "En 1965 tomó el control de Berkshire, una textil que se fundía, y la convirtió en un gigante de seguros, energía y trenes.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/x-106.mp4@1",
+      "k": "1965",
+      "h": "Una textil <i>que se fundía</i>",
+      "cred": "Archivo · etischer",
+      "pie": "Fábrica textil antigua, museo de Lowell (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/x-180.mp4@1",
+      "k": "Berkshire Hathaway",
+      "h": "Seguros, energía <i>y trenes</i>",
+      "cred": "Archivo · The Great Western Guy",
+      "pie": "Tren (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Su receta parecía aburrida: comprar buenas empresas a buen precio y esperar. Mientras el mercado cambiaba de pareja todos los viernes, él compró Coca-Cola en 1988 y no la soltó nunca más.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/archivo-historico/tf-024.mp4@1",
+      "k": "Su receta",
+      "h": "Comprar bien <i>y esperar</i>",
+      "cred": "Archivo · skip@avgeeks.com",
+      "pie": "Bolsa de Nueva York, años 60 (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/x-142.mp4@1",
+      "k": "Coca-Cola",
+      "h": "Desde 1988, <i>sin soltarla</i>",
+      "cred": "Archivo · Sunswell Bottling Machinery",
+      "pie": "Embotelladora (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Diez mil dólares puestos en Berkshire en 1965 llegaron a valer más de 500 millones a fines de 2024.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Berkshire, valor de mercado por acción entre 1965 y 2024",
+      "num": "+5.502.284 %",
+      "color": "gr",
+      "en": 0.1,
+      "h": "US$ 10.000 → <i>más de 500 millones</i>",
+      "src": "Fuente: carta anual de Berkshire 2024"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/dolares-billetes/tf-001.mp4@1",
+      "k": "Diez mil dólares",
+      "h": "Más de <i>500 millones</i>",
+      "cred": "Archivo · StockVid - Royalty Free Footage",
+      "pie": "Billetes (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Y prometió donar casi toda su fortuna. Junto a Bill y Melinda Gates lanzó el Giving Pledge, para que otros millonarios hicieran lo mismo.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "De su fortuna, prometida a donación",
+      "num": "99 %",
+      "color": "bl",
+      "en": 0.1,
+      "h": "Giving Pledge, <i>2010</i>",
+      "src": "Fuente: Giving Pledge e Infobae"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/oficinas-traders/tf-010.mp4@1",
+      "k": "Con Bill y Melinda Gates",
+      "h": "Para que otros <i>donen</i>",
+      "cred": "Archivo · Epic Cinematic",
+      "pie": "Oficina (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "En 2025 anunció su retiro y dejó la empresa en manos de Greg Abel.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "lista",
+      "k": "Berkshire Hathaway",
+      "h": "El <i>relevo</i>",
+      "items": [
+       {
+        "t": "Mayo 2025",
+        "en": 0.15,
+        "r": "Anuncia su retiro"
+       },
+       {
+        "t": "2026",
+        "en": 0.75,
+        "r": "Greg Abel, CEO",
+        "hi": true
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Se va el hombre que convirtió la paciencia en el mejor negocio del mundo.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/x-174.mp4@1",
+      "k": "Se va el hombre",
+      "h": "Que hizo de la <i>paciencia</i>",
+      "cred": "Archivo · TAPP Channel",
+      "pie": "Omaha de noche (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "remate",
+      "big": "El mejor negocio del mundo",
+      "color": "roj",
+      "en": 0.15
+     }
+    ]
+   ]
+  }
+ ]
+}

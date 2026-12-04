@@ -1,0 +1,302 @@
+{
+ "voz": "voz-tf116.wav",
+ "palabras": "voz-tf116.json",
+ "tempo": 1.21,
+ "cierre": 1.8,
+ "portada": {
+  "g": "portada",
+  "pos": "50% 50%",
+  "k": "LA NOTICIA DEL DÍA",
+  "img": "img/fr-c-px-002.jpg",
+  "h": "Bitcoin <b>se asustó</b> con la IA",
+  "sub": "Cayó casi 12 % en un día"
+ },
+ "segs": [
+  {
+   "txt": "Bitcoin tuvo el día del que cree que su ex le sabe la clave del celular.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/cripto/px-002.mp4@1",
+      "k": "Bitcoin",
+      "h": "Un día <i>de nervios</i>",
+      "cred": "Video: Pixabay · zillurrahman1",
+      "pie": "Animación de bitcoin (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "El miércoles, la NSA y otras dos agencias de Estados Unidos pidieron acelerar el cambio a una criptografía resistente a computadoras cuánticas: dijeron que avances recientes de la IA, sumados a la computación cuántica, son un riesgo para la información sensible.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/empresas-tech/px-010.mp4@1",
+      "k": "NSA y otras dos agencias",
+      "h": "Criptografía <i>poscuántica</i>",
+      "cred": "Video: Pixabay · izhar-ahamed",
+      "pie": "Centro de datos (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/nw-004.mp4@1",
+      "k": "IA + computación cuántica",
+      "h": "Un riesgo para <i>la información</i>",
+      "cred": "Video: Pixabay · motionstock",
+      "pie": "Circuito (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "El mercado lo leyó como una amenaza para Bitcoin, aunque criptógrafos aclararon que no lo afecta tal como funciona hoy.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/cripto/px-010.mp4@1",
+      "k": "El mercado",
+      "h": "Lo leyó como <i>amenaza</i>",
+      "cred": "Video: Pixabay · MasterTux",
+      "pie": "Criptomonedas (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/cripto/tf-007.mp4@1",
+      "k": "Criptógrafos",
+      "h": "No afecta a Bitcoin <i>tal como funciona hoy</i>",
+      "cred": "Archivo · RelaxTV",
+      "pie": "Criptomonedas (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Aviso: entre las empresas que firmaron una advertencia sobre este tema está Anthropic, la que hace Claude, la inteligencia artificial con la que se arma esta cuenta.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Esta cuenta se arma con Claude, de Anthropic. No es recomendación.",
+      "num": "Aviso",
+      "color": "bl",
+      "en": 0.1,
+      "h": "Entre las <i>firmantes</i>"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/wall-street-nyse/px-009.mp4@1",
+      "k": "Aviso",
+      "h": "Esta cuenta se arma <i>con Claude</i>",
+      "cred": "Video: Pixabay · gofurxp",
+      "pie": "Pantalla de mercado (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Este jueves, Bitcoin cayó casi 12 por ciento, a cerca de 52 mil dólares. Lo más bajo desde agosto de 2024.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Bitcoin, cierre 3/12 frente al 2/12: cerca de US$ 52.000",
+      "num": "-11,7 %",
+      "color": "roj",
+      "en": 0.1,
+      "h": "Lo más bajo <i>desde agosto de 2024</i>",
+      "src": "Fuente: Yahoo Finance (cierre 3/12)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "linea",
+      "k": "Bitcoin, US$ (cierre mensual)",
+      "h": "Un año <i>en baja</i>",
+      "series": [
+       {
+        "pts": [
+         78621,
+         66996,
+         68233,
+         76304,
+         73580,
+         58559,
+         62814,
+         78549,
+         83554,
+         77435,
+         59536,
+         52035
+        ],
+        "label": "US$",
+        "color": "roj",
+        "fmt": false
+       }
+      ],
+      "xl": [
+       "ene",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "jue 3/12"
+      ],
+      "src": "Fuente: Yahoo Finance"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Strategy, la empresa que más bitcoin acumula, cayó más de 15 por ciento. Coinbase, casi 10.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "barras",
+      "k": "Cierre del jueves 3/12",
+      "h": "Las de cripto <i>en rojo</i>",
+      "bars": [
+       {
+        "label": "Strategy",
+        "v": 15.5,
+        "txt": "-15,5 %",
+        "color": "roj",
+        "en": 0.15
+       },
+       {
+        "label": "Coinbase",
+        "v": 9.9,
+        "txt": "-9,9 %",
+        "color": "roj",
+        "en": 0.65
+       }
+      ],
+      "src": "Fuente: Yahoo Finance; AP"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Del otro lado, las de ciberseguridad volaron: Palo Alto Networks subió 14 por ciento y Cloudflare 13.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "barras",
+      "k": "Cierre del jueves 3/12",
+      "h": "Ciberseguridad <i>vuela</i>",
+      "bars": [
+       {
+        "label": "Palo Alto",
+        "v": 14.2,
+        "txt": "+14,2 %",
+        "color": "gr",
+        "en": 0.15
+       },
+       {
+        "label": "Cloudflare",
+        "v": 13.2,
+        "txt": "+13,2 %",
+        "color": "gr",
+        "en": 0.65
+       }
+      ],
+      "src": "Fuente: Yahoo Finance; AP"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/wall-street-nyse/px-008.mp4@1",
+      "k": "Wall Street",
+      "h": "Unas suben, <i>otras caen</i>",
+      "cred": "Video: Pixabay · gofurxp",
+      "pie": "Pantalla de mercado (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ojo: la misma NSA aclaró que esto no es una amenaza inmediata ni generalizada.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Las agencias: no es una amenaza inmediata ni generalizada",
+      "num": "Ojo",
+      "color": "bl",
+      "en": 0.1,
+      "h": "La <i>letra chica</i>",
+      "src": "Fuente: comunicado NSA, ONCD y CISA (2/12), vía AP"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ya sabés: en el mercado, el miedo siempre llega antes que la letra chica.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/cripto/px-005.mp4@1",
+      "k": "Ya sabés",
+      "h": "El miedo llega <i>primero</i>",
+      "cred": "Video: Pixabay · Eartvideos",
+      "pie": "Bitcoin (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "remate",
+      "big": "Antes que la letra chica",
+      "color": "roj",
+      "en": 0.15
+     }
+    ]
+   ]
+  }
+ ]
+}
