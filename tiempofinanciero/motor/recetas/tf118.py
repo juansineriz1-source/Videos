@@ -1,0 +1,9 @@
+PORTADA=dict(k='LA NOTICIA DEL DÍA',img='kd-022@2',h='A los chips les <b>llegó la cuenta</b>',sub='Cierre del viernes 4/12 en Wall Street')
+SEGS=[
+ [A('kd-022@1','Chips e IA','Una <i>primera cita</i>',pie='Chip de computadora (imagen ilustrativa)'),A('kd-023@1','Todo divino','Hasta que <i>llegó la cuenta</i>',pie='Circuito (imagen ilustrativa)')],
+ [N('-7,8 %','Nvidia, cierre del viernes 4/12/2026 frente al jueves',h='Cierre del <i>viernes 4/12</i>',color='roj',src='Fuente: Yahoo Finance; Portfolio Terminal'),L('Nvidia, US$ por acción (cierres)','Cierre del <i>viernes 4/12</i>',[155.38,149.30,150.49,152.55,156.67,151.72,150.57,138.81],xl=['24/11','','','','','','','vie 4/12'],label='US$',src='Fuente: Yahoo Finance',min=100),Li('Cierre del viernes 4/12','También <i>en rojo</i>',[('Broadcom','-7,8 %',1),('AMD','-8,0 %',1)],w=3)],
+ [Li('Cierre del viernes 4/12','Los <i>índices</i>',[('Nasdaq','-2,37 %',1),('S&P 500','-1,47 %'),('Dow Jones','-0,77 %')],w=2),A('nw-006@1','Nasdaq','El de las <i>tecnológicas</i>',pie='Animación de pantalla de mercado (imagen ilustrativa)')],
+ [A('kd-024@1','¿Por qué?','Dudas sobre <i>la ganancia</i>',pie='Animación de datos (imagen ilustrativa)'),N('IA','¿Deja suficiente ganancia para justificar lo que se gasta en chips y centros de datos?',h='Las <i>dudas</i>, según AP',color='bl',src='Fuente: AP vía Yahoo Finance (4/12/2026)'),A('pf:tf-010@1','Nvidia','El que <i>más pesó</i>',pie='Jensen Huang, CEO de Nvidia, en GTC 2026 (archivo, NVIDIA)')],
+ [A('x-179@1','Ojo','Subieron <i>más de las que bajaron</i>',pie='Piso de la Bolsa de Nueva York (archivo)'),A('wsn:px-007@1','El golpe','Las grandes <i>de la IA</i>',pie='Animación de mercado (imagen ilustrativa)')],
+ [A('wsn:px-010@1','Ya sabés','Alguien <i>pregunta</i>',pie='Manhattan (imagen ilustrativa)'),R('Quién paga')],
+]

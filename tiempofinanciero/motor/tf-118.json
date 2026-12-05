@@ -1,0 +1,266 @@
+{
+ "voz": "voz-tf118.wav",
+ "palabras": "voz-tf118.json",
+ "tempo": 1.21,
+ "cierre": 1.8,
+ "portada": {
+  "g": "portada",
+  "pos": "50% 50%",
+  "k": "LA NOTICIA DEL DÍA",
+  "img": "img/fr-kd-022.jpg",
+  "h": "A los chips les <b>llegó la cuenta</b>",
+  "sub": "Cierre del viernes 4/12 en Wall Street"
+ },
+ "segs": [
+  {
+   "txt": "Los chips de Wall Street tuvieron una primera cita con la inteligencia artificial: todo divino, hasta que llegó la cuenta.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/kd-022.mp4@1",
+      "k": "Chips e IA",
+      "h": "Una <i>primera cita</i>",
+      "cred": "Video: Pixabay · Danil_Shostak",
+      "pie": "Chip de computadora (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/kd-023.mp4@1",
+      "k": "Todo divino",
+      "h": "Hasta que <i>llegó la cuenta</i>",
+      "cred": "Video: Pixabay · motionstock",
+      "pie": "Circuito (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "El viernes, Nvidia cayó casi 8 por ciento. Broadcom y AMD, también cerca de 8.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Nvidia, cierre del viernes 4/12/2026 frente al jueves",
+      "num": "-7,8 %",
+      "color": "roj",
+      "en": 0.1,
+      "h": "Cierre del <i>viernes 4/12</i>",
+      "src": "Fuente: Yahoo Finance; Portfolio Terminal"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "linea",
+      "k": "Nvidia, US$ por acción (cierres)",
+      "h": "Cierre del <i>viernes 4/12</i>",
+      "series": [
+       {
+        "pts": [
+         155.38,
+         149.3,
+         150.49,
+         152.55,
+         156.67,
+         151.72,
+         150.57,
+         138.81
+        ],
+        "label": "US$",
+        "color": "roj",
+        "fmt": false
+       }
+      ],
+      "xl": [
+       "24/11",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "vie 4/12"
+      ],
+      "src": "Fuente: Yahoo Finance",
+      "min": 100
+     }
+    ],
+    [
+     "g",
+     3,
+     {
+      "g": "lista",
+      "k": "Cierre del viernes 4/12",
+      "h": "También <i>en rojo</i>",
+      "items": [
+       {
+        "t": "Broadcom",
+        "en": 0.15,
+        "r": "-7,8 %",
+        "hi": true
+       },
+       {
+        "t": "AMD",
+        "en": 0.75,
+        "r": "-8,0 %",
+        "hi": true
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "El Nasdaq, el índice de las tecnológicas, bajó 2,4 por ciento, y el S&P 500, 1,5.",
+   "vis": [
+    [
+     "g",
+     2,
+     {
+      "g": "lista",
+      "k": "Cierre del viernes 4/12",
+      "h": "Los <i>índices</i>",
+      "items": [
+       {
+        "t": "Nasdaq",
+        "en": 0.15,
+        "r": "-2,37 %",
+        "hi": true
+       },
+       {
+        "t": "S&P 500",
+        "en": 0.45,
+        "r": "-1,47 %"
+       },
+       {
+        "t": "Dow Jones",
+        "en": 0.75,
+        "r": "-0,77 %"
+       }
+      ]
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/nw-006.mp4@1",
+      "k": "Nasdaq",
+      "h": "El de las <i>tecnológicas</i>",
+      "cred": "Video: Pixabay · MrWashingt0n",
+      "pie": "Animación de pantalla de mercado (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "¿Por qué? Según la agencia AP, siguen las dudas sobre si la inteligencia artificial va a dejar suficiente ganancia para justificar lo que se gasta en chips y centros de datos.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/kd-024.mp4@1",
+      "k": "¿Por qué?",
+      "h": "Dudas sobre <i>la ganancia</i>",
+      "cred": "Video: Pixabay · FindingFootage",
+      "pie": "Animación de datos (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "¿Deja suficiente ganancia para justificar lo que se gasta en chips y centros de datos?",
+      "num": "IA",
+      "color": "bl",
+      "en": 0.1,
+      "h": "Las <i>dudas</i>, según AP",
+      "src": "Fuente: AP vía Yahoo Finance (4/12/2026)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/personas-famosas/tf-010.mp4@1",
+      "k": "Nvidia",
+      "h": "El que <i>más pesó</i>",
+      "cred": "Archivo · NVIDIA",
+      "pie": "Jensen Huang, CEO de Nvidia, en GTC 2026 (archivo, NVIDIA)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ojo: según AP, dentro del S&P 500 subieron más acciones de las que bajaron. El golpe vino de las grandes de la IA, que pesan mucho en el índice.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/x-179.mp4@1",
+      "k": "Ojo",
+      "h": "Subieron <i>más de las que bajaron</i>",
+      "cred": "Archivo · New York Stock Exchange",
+      "pie": "Piso de la Bolsa de Nueva York (archivo)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/wall-street-nyse/px-007.mp4@1",
+      "k": "El golpe",
+      "h": "Las grandes <i>de la IA</i>",
+      "cred": "Video: Pixabay · gofurxp",
+      "pie": "Animación de mercado (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ya sabés: en una cita y en la bolsa, tarde o temprano alguien pregunta quién paga.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/wall-street-nyse/px-010.mp4@1",
+      "k": "Ya sabés",
+      "h": "Alguien <i>pregunta</i>",
+      "cred": "Video: Pixabay · BZprod",
+      "pie": "Manhattan (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "remate",
+      "big": "Quién paga",
+      "color": "roj",
+      "en": 0.15
+     }
+    ]
+   ]
+  }
+ ]
+}
