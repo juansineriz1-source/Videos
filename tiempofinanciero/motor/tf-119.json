@@ -1,0 +1,219 @@
+{
+ "voz": "voz-tf119.wav",
+ "palabras": "voz-tf119.json",
+ "tempo": 1.21,
+ "cierre": 1.8,
+ "portada": {
+  "g": "portada",
+  "pos": "50% 50%",
+  "k": "LA NOTICIA DEL DÍA",
+  "img": "img/fr-sp-tf-003.jpg",
+  "h": "La inflación, <b>como la suegra</b>",
+  "sub": "Lo que se espera de noviembre"
+ },
+ "segs": [
+  {
+   "txt": "La inflación es como la suegra: no se va nunca, pero en noviembre habría venido un poco más tranquila.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/supermercado-precios/tf-003.mp4@1",
+      "k": "La inflación",
+      "h": "Como <i>la suegra</i>",
+      "cred": "Archivo · Aviones y Ciudades",
+      "pie": "Supermercado en Buenos Aires (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/supermercado-precios/tf-005.mp4@1",
+      "k": "Noviembre",
+      "h": "Un poco más <i>tranquila</i>",
+      "cred": "Archivo · Aviones y Ciudades",
+      "pie": "Supermercado en Buenos Aires (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "El martes 15, el INDEC publica la inflación de noviembre.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "INDEC: inflación de noviembre, martes 15/12, 16 h",
+      "num": "15/12",
+      "color": "bl",
+      "en": 0.1,
+      "h": "El dato <i>oficial</i>",
+      "src": "Fuente: INDEC, calendario de difusión"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Según las consultoras, entre 1,6 y 1,9 por ciento. El relevamiento del Banco Central, 1,8.",
+   "vis": [
+    [
+     "g",
+     2,
+     {
+      "g": "lista",
+      "k": "Inflación de noviembre, estimado",
+      "h": "Según <i>las consultoras</i>",
+      "items": [
+       {
+        "t": "C&T",
+        "en": 0.15,
+        "r": "1,6 % (GBA)"
+       },
+       {
+        "t": "Eco Go",
+        "en": 0.3,
+        "r": "1,7 %"
+       },
+       {
+        "t": "Libertad y Progreso",
+        "en": 0.45,
+        "r": "1,8 %"
+       },
+       {
+        "t": "Equilibra",
+        "en": 0.6,
+        "r": "1,9 %"
+       },
+       {
+        "t": "REM del BCRA",
+        "en": 0.75,
+        "r": "1,8 %",
+        "hi": true
+       }
+      ],
+      "src": "Fuente: El Liberal, iProfesional, La Gaceta (dic. 2026)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "En octubre había sido 2,2 por ciento.",
+   "vis": [
+    [
+     "g",
+     2,
+     {
+      "g": "lista",
+      "k": "Octubre y noviembre",
+      "h": "Viene <i>más baja</i>",
+      "items": [
+       {
+        "t": "Octubre (dato oficial INDEC)",
+        "en": 0.15,
+        "r": "2,2 %"
+       },
+       {
+        "t": "Noviembre (estimado)",
+        "en": 0.75,
+        "r": "1,6 a 1,9 %",
+        "hi": true
+       }
+      ],
+      "src": "Fuente: INDEC; consultoras privadas"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "¿Qué la calmó? Según las consultoras, bajaron las verduras y hubo muchas promociones. Lo que más subió, las tarifas.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/supermercado-precios/tf-001.mp4@1",
+      "k": "¿Qué la calmó?",
+      "h": "Bajaron <i>las verduras</i>",
+      "cred": "Archivo · Aviones y Ciudades",
+      "pie": "Verdulería en Buenos Aires (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/supermercado-precios/tf-008.mp4@1",
+      "k": "Promociones",
+      "h": "Muchas <i>ofertas</i>",
+      "cred": "Archivo · Footage Factory",
+      "pie": "Supermercado (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/buenos-aires-city-bcra/tf-053.mp4@1",
+      "k": "Lo que más subió",
+      "h": "Las <i>tarifas</i>",
+      "cred": "Archivo · WANDER WALKS ARGENTINA",
+      "pie": "Buenos Aires (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ojo: son estimaciones. El dato oficial es el del martes.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Son estimaciones privadas. El dato oficial es el del martes 15/12.",
+      "num": "Ojo",
+      "color": "bl",
+      "en": 0.1,
+      "h": "No es <i>el dato oficial</i>"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ya sabés: con la inflación, como con la suegra, lo importante no es que venga, sino cuánto se queda.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/buenos-aires-city-bcra/tf-042.mp4@1",
+      "k": "Ya sabés",
+      "h": "No importa <i>que venga</i>",
+      "cred": "Archivo · People Watching",
+      "pie": "Peatonal Florida, Buenos Aires (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "remate",
+      "big": "Sino cuánto se queda",
+      "color": "roj",
+      "en": 0.15
+     }
+    ]
+   ]
+  }
+ ]
+}
