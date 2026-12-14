@@ -1,0 +1,253 @@
+{
+ "voz": "voz-tf120.wav",
+ "palabras": "voz-tf120.json",
+ "tempo": 1.21,
+ "cierre": 1.8,
+ "portada": {
+  "g": "portada",
+  "pos": "50% 50%",
+  "k": "LA NOTICIA DEL DÍA",
+  "img": "img/fr-pe-tf-027.jpg",
+  "h": "Al petróleo le <b>sobran pretendientes</b>",
+  "sub": "Cierre del viernes 11/12"
+ },
+ "segs": [
+  {
+   "txt": "Al petróleo le pasó lo del que se hace el difícil: apareció demasiada competencia y tuvo que bajar el precio.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/petroleo-energia/tf-026.mp4@1",
+      "k": "El petróleo",
+      "h": "Se hacía <i>el difícil</i>",
+      "cred": "Archivo · Unwind Free Stock Videos",
+      "pie": "Yacimiento petrolero en el desierto (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/petroleo-energia/tf-027.mp4@1",
+      "k": "Demasiada competencia",
+      "h": "Tuvo que <i>bajar el precio</i>",
+      "cred": "Archivo · Unwind Free Stock Videos",
+      "pie": "Campo petrolero (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "El viernes, el Brent, el petróleo de referencia mundial, cayó 6 por ciento, a menos de 85 dólares el barril.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Brent, cierre del viernes 11/12/2026 frente al jueves: US$ 84,77",
+      "num": "-6,0 %",
+      "color": "roj",
+      "en": 0.1,
+      "h": "Cierre del <i>viernes 11/12</i>",
+      "src": "Fuente: Yahoo Finance"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "linea",
+      "k": "Brent, US$ por barril (cierre semanal)",
+      "h": "Lo más bajo <i>desde agosto</i>",
+      "series": [
+       {
+        "pts": [
+         80.59,
+         71.99,
+         72.13,
+         76.01,
+         88.1,
+         96.78,
+         90.12,
+         83.55,
+         88.52,
+         94.39,
+         89.31,
+         96.28,
+         104.61,
+         103.87,
+         104.32,
+         102.25,
+         104.72,
+         109.86,
+         116.72,
+         117.64,
+         98.32,
+         95.84,
+         92.57,
+         95.44,
+         91.63,
+         84.77
+        ],
+        "label": "US$",
+        "color": "roj",
+        "fmt": false
+       }
+      ],
+      "xl": [
+       "jun",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "ago",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "oct",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "vie 11/12"
+      ],
+      "src": "Fuente: Yahoo Finance",
+      "min": 0
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Es lo más bajo desde agosto. El petróleo de Estados Unidos, el WTI, cayó casi lo mismo.",
+   "vis": [
+    [
+     "g",
+     2,
+     {
+      "g": "lista",
+      "k": "Cierre del viernes 11/12",
+      "h": "Los dos <i>en baja</i>",
+      "items": [
+       {
+        "t": "Brent",
+        "en": 0.15,
+        "r": "90,18 → 84,77",
+        "hi": true
+       },
+       {
+        "t": "WTI",
+        "en": 0.75,
+        "r": "81,91 → 77,20",
+        "hi": true
+       }
+      ],
+      "src": "Fuente: Yahoo Finance (cierres 10/12 y 11/12)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "¿Por qué? Según el banco Saxo, la producción del Golfo ya se acerca a la de antes del conflicto en la región, y Arabia Saudita y Emiratos bajaron sus precios de venta para enero.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/puertos-comercio/tf-006.mp4@1",
+      "k": "¿Por qué?",
+      "h": "Más oferta <i>del Golfo</i>",
+      "cred": "Archivo · Finding Footage",
+      "pie": "Terminal portuaria con tanques (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "La producción del Golfo se acerca a la de antes del conflicto. Arabia Saudita y Emiratos bajaron precios para enero.",
+      "num": "Saxo",
+      "color": "bl",
+      "en": 0.1,
+      "h": "Según <i>Saxo Bank</i>",
+      "src": "Fuente: Saxo Bank (14/12/2026)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Y la Agencia Internacional de Energía espera que sobre petróleo, según el mismo informe.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/extra/x-135.mp4@1",
+      "k": "AIE",
+      "h": "Espera <i>que sobre</i>",
+      "cred": "Archivo · Video Vault",
+      "pie": "Tanques de petróleo, Hong Kong (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Espera exceso de oferta para reponer inventarios",
+      "num": "AIE",
+      "color": "bl",
+      "en": 0.1,
+      "h": "Según <i>el mismo informe</i>",
+      "src": "Fuente: AIE, vía Saxo Bank"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ya sabés: en el mercado, como en el amor, cuando sobra oferta, el precio baja.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "v:banco/petroleo-energia/tf-024.mp4@1",
+      "k": "Ya sabés",
+      "h": "Como <i>en el amor</i>",
+      "cred": "Archivo · Stockroll: Royalty-Free Stock Footage",
+      "pie": "Surtidor de combustible (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "remate",
+      "big": "Si sobra oferta, baja el precio",
+      "color": "roj",
+      "en": 0.15
+     }
+    ]
+   ]
+  }
+ ]
+}

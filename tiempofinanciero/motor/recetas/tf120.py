@@ -1,0 +1,9 @@
+PORTADA=dict(k='LA NOTICIA DEL DÍA',img='pe:tf-027@2',h='Al petróleo le <b>sobran pretendientes</b>',sub='Cierre del viernes 11/12')
+SEGS=[
+ [A('pe:tf-026@1','El petróleo','Se hacía <i>el difícil</i>',pie='Yacimiento petrolero en el desierto (imagen ilustrativa)'),A('pe:tf-027@1','Demasiada competencia','Tuvo que <i>bajar el precio</i>',pie='Campo petrolero (imagen ilustrativa)')],
+ [N('-6,0 %','Brent, cierre del viernes 11/12/2026 frente al jueves: US$ 84,77',h='Cierre del <i>viernes 11/12</i>',color='roj',src='Fuente: Yahoo Finance'),L('Brent, US$ por barril (cierre semanal)','Lo más bajo <i>desde agosto</i>',[80.59,71.99,72.13,76.01,88.1,96.78,90.12,83.55,88.52,94.39,89.31,96.28,104.61,103.87,104.32,102.25,104.72,109.86,116.72,117.64,98.32,95.84,92.57,95.44,91.63,84.77],xl=['jun','','','','','','','ago','','','','','','','','','oct','','','','','','','','','vie 11/12'],label='US$',src='Fuente: Yahoo Finance',min=0)],
+ [Li('Cierre del viernes 11/12','Los dos <i>en baja</i>',[('Brent','90,18 → 84,77',1),('WTI','81,91 → 77,20',1)],w=2,src='Fuente: Yahoo Finance (cierres 10/12 y 11/12)')],
+ [A('pc:tf-006@1','¿Por qué?','Más oferta <i>del Golfo</i>',pie='Terminal portuaria con tanques (imagen ilustrativa)'),N('Saxo','La producción del Golfo se acerca a la de antes del conflicto. Arabia Saudita y Emiratos bajaron precios para enero.',h='Según <i>Saxo Bank</i>',color='bl',src='Fuente: Saxo Bank (14/12/2026)')],
+ [A('x-135@1','AIE','Espera <i>que sobre</i>',pie='Tanques de petróleo, Hong Kong (imagen ilustrativa)'),N('AIE','Espera exceso de oferta para reponer inventarios',h='Según <i>el mismo informe</i>',color='bl',src='Fuente: AIE, vía Saxo Bank')],
+ [A('pe:tf-024@1','Ya sabés','Como <i>en el amor</i>',pie='Surtidor de combustible (imagen ilustrativa)'),R('Si sobra oferta, baja el precio')],
+]
