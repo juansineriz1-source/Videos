@@ -1,0 +1,205 @@
+{
+ "voz": "voz-tf121.wav",
+ "palabras": "voz-tf121.json",
+ "tempo": 1.21,
+ "cierre": 1.8,
+ "portada": {
+  "g": "portada",
+  "pos": "50% 50%",
+  "k": "LA NOTICIA DEL DÍA",
+  "img": "img/fr-197211.jpg",
+  "h": "Riesgo país: <b>el cuñado que vuelve</b>",
+  "sub": "Lunes 14/12"
+ },
+ "segs": [
+  {
+   "txt": "El riesgo país es como el cuñado en las fiestas: cuando pensás que se fue, vuelve.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "c:386656@2",
+      "k": "Riesgo país",
+      "h": "Como el cuñado <i>en las fiestas</i>",
+      "cred": "Video: Pixabay",
+      "pie": "Cena familiar (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "c:197211@2",
+      "k": "Cuando pensás que se fue",
+      "h": "<i>Vuelve</i>",
+      "cred": "Video: Pixabay",
+      "pie": "Obelisco, Buenos Aires (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Este lunes, a media tarde, el riesgo país subió 35 puntos, a 979.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Riesgo país J.P. Morgan, puntos básicos: +35, lunes 14/12, 15:40 h",
+      "num": "979",
+      "color": "roj",
+      "en": 0.1,
+      "h": "Lunes <i>14/12, 15:40 h</i>",
+      "src": "Fuente: Noticias de Bariloche; Infobae"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "El jueves había tocado la zona de los 906, según El Ancasti.",
+   "vis": [
+    [
+     "g",
+     2,
+     {
+      "g": "lista",
+      "k": "Riesgo país",
+      "h": "<i>Vuelve</i> a subir",
+      "items": [
+       {
+        "t": "Jueves 10/12 (El Ancasti)",
+        "en": 0.15,
+        "r": "~906"
+       },
+       {
+        "t": "Lunes 14/12, 15:40 h",
+        "en": 0.75,
+        "r": "979",
+        "hi": true
+       }
+      ],
+      "src": "Fuente: El Ancasti; Noticias de Bariloche"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "¿Por qué? Bajaron los bonos argentinos en dólares, y según los informes del mercado, hay dudas sobre cómo se van a pagar los vencimientos de 2027 y sobre el escenario político.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "c:170042@2",
+      "k": "¿Por qué?",
+      "h": "Bajaron <i>los bonos</i>",
+      "cred": "Video: Pixabay",
+      "pie": "Buenos Aires (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Dudas sobre cómo pagar los vencimientos de 2027 y sobre el escenario político",
+      "num": "2027",
+      "color": "bl",
+      "en": 0.1,
+      "h": "Según <i>los informes del mercado</i>",
+      "src": "Fuente: Continental, El Ancasti, Dolarhoy, Urgente24"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Pero no todo fue rojo: las acciones subieron. El Merval ganaba 2,3 por ciento, e YPF cerró con una suba de 3,7 por ciento en Wall Street.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "c:204306@2",
+      "k": "Pero",
+      "h": "No todo <i>fue rojo</i>",
+      "cred": "Video: Pixabay",
+      "pie": "Pantalla de mercado (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     2,
+     {
+      "g": "lista",
+      "k": "Lunes 14/12",
+      "h": "Las acciones <i>subieron</i>",
+      "items": [
+       {
+        "t": "Merval (15:40 h)",
+        "en": 0.15,
+        "r": "+2,3 %"
+       },
+       {
+        "t": "ADR de YPF (cierre)",
+        "en": 0.75,
+        "r": "+3,7 %",
+        "hi": true
+       }
+      ],
+      "src": "Fuente: Noticias de Bariloche; Infobae; Yahoo Finance"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ojo: el riesgo país y el Merval son datos de la tarde, no del cierre.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Riesgo país y Merval: datos de las 15:40 h, no de cierre",
+      "num": "Ojo",
+      "color": "bl",
+      "en": 0.1,
+      "h": "Datos <i>de la tarde</i>"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ya sabés: el riesgo país, como el cuñado, no se va hasta que alguien le paga.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "c:19309@2",
+      "k": "Ya sabés",
+      "h": "No se va <i>hasta que alguien le paga</i>",
+      "cred": "Video: Pixabay",
+      "pie": "Puerto Madero, Buenos Aires (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "remate",
+      "big": "Hasta que alguien le paga",
+      "color": "roj",
+      "en": 0.15
+     }
+    ]
+   ]
+  }
+ ]
+}
