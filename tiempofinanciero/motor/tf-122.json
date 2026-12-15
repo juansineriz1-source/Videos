@@ -1,0 +1,256 @@
+{
+ "voz": "voz-tf122.wav",
+ "palabras": "voz-tf122.json",
+ "tempo": 1.21,
+ "cierre": 1.8,
+ "portada": {
+  "g": "portada",
+  "pos": "50% 50%",
+  "k": "LA NOTICIA DEL DÍA",
+  "img": "img/fr-377885.jpg",
+  "h": "Oracle y <b>la tarjeta del viejo</b>",
+  "sub": "El balance del lunes 14/12"
+ },
+ "segs": [
+  {
+   "txt": "Oracle viene gastando en inteligencia artificial como pibe con la tarjeta del viejo. Este lunes mostró qué compró.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "c:377885@2",
+      "k": "Oracle",
+      "h": "Gasta en IA <i>a lo grande</i>",
+      "cred": "Video: Pixabay",
+      "pie": "Centro de datos (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "c:63843@1",
+      "k": "La tarjeta del viejo",
+      "h": "¿Qué <i>compró</i>?",
+      "cred": "Video: Pixabay",
+      "pie": "Tarjeta de crédito (imagen ilustrativa)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Presentó su balance y ganó 2,04 dólares por acción, contra 1,89 que esperaba el mercado.",
+   "vis": [
+    [
+     "g",
+     2,
+     {
+      "g": "lista",
+      "k": "Ganancia ajustada por acción",
+      "h": "Le ganó <i>al pronóstico</i>",
+      "items": [
+       {
+        "t": "Esperado (consenso de analistas)",
+        "en": 0.15,
+        "r": "US$ 1,89"
+       },
+       {
+        "t": "Dato",
+        "en": 0.75,
+        "r": "US$ 2,04",
+        "hi": true
+       }
+      ],
+      "src": "Fuente: Benzinga; FinanceFeeds (14/12/2026)"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Sus ingresos subieron 38 por ciento, a 22 mil 100 millones de dólares.",
+   "vis": [
+    [
+     "g",
+     2,
+     {
+      "g": "num",
+      "k": "Ingresos del trimestre: US$ 22.100 millones",
+      "num": "+38 %",
+      "color": "ver",
+      "en": 0.1,
+      "h": "Ingresos <i>en alza</i>",
+      "src": "Fuente: Benzinga; FinanceFeeds"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Y lo que más creció fue su nube de infraestructura: 146 por ciento.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "c:14900@2",
+      "k": "Lo que más creció",
+      "h": "Su nube <i>de infraestructura</i>",
+      "cred": "Video: Pixabay",
+      "pie": "Centro de datos (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     2,
+     {
+      "g": "num",
+      "k": "Oracle Cloud Infrastructure: US$ 10.000 millones",
+      "num": "+146 %",
+      "color": "ver",
+      "en": 0.1,
+      "h": "Oracle Cloud <i>Infrastructure</i>",
+      "src": "Fuente: Benzinga; FinanceFeeds"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "La acción, que en el año perdió cerca de la mitad, subía alrededor de 3 por ciento antes de la apertura del martes.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "linea",
+      "k": "Oracle, US$ por acción (cierre semanal)",
+      "h": "Cerca de la mitad <i>en el año</i>",
+      "series": [
+       {
+        "pts": [
+         195.71,
+         198.52,
+         164.58,
+         145.4,
+         139.66,
+         175.06,
+         195.95,
+         225.78,
+         184.29,
+         140.27,
+         114.99,
+         150.52,
+         158.78,
+         137.1,
+         128.23,
+         116.1,
+         101.19,
+         97.52,
+         98.6
+        ],
+        "label": "US$",
+        "color": "roj",
+        "fmt": false
+       }
+      ],
+      "xl": [
+       "fin 2025",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "lun 14/12"
+      ],
+      "src": "Fuente: Yahoo Finance",
+      "min": 0
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Preapertura martes 15/12, 7:10 h de Buenos Aires: US$ 101,14 contra 98,60",
+      "num": "+2,6 %",
+      "color": "ver",
+      "en": 0.1,
+      "h": "Preapertura <i>martes 15/12, 7:10 h</i>",
+      "src": "Fuente: Yahoo Finance"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ojo: la cuenta todavía no cierra. En el trimestre invirtió casi 31 mil millones y gastó más plata de la que generó.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "c:242599@1",
+      "k": "Ojo",
+      "h": "La cuenta <i>todavía no cierra</i>",
+      "cred": "Video: Pixabay",
+      "pie": "Servidores (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "num",
+      "k": "Inversión del trimestre; flujo de caja libre negativo",
+      "num": "US$ 30.800 M",
+      "color": "roj",
+      "en": 0.1,
+      "h": "Gastó más <i>de lo que generó</i>",
+      "src": "Fuente: FinanceFeeds; The Bay Area Brief"
+     }
+    ]
+   ]
+  },
+  {
+   "txt": "Ya sabés: gastar con la tarjeta está bien, mientras alguien pague el resumen.",
+   "vis": [
+    [
+     "g",
+     1,
+     {
+      "g": "archivo",
+      "bg": "c:304598@1",
+      "k": "Ya sabés",
+      "h": "Gastar con la tarjeta <i>está bien</i>",
+      "cred": "Video: Pixabay",
+      "pie": "Tarjeta de crédito (imagen ilustrativa)"
+     }
+    ],
+    [
+     "g",
+     1,
+     {
+      "g": "remate",
+      "big": "Mientras alguien pague el resumen",
+      "color": "roj",
+      "en": 0.15
+     }
+    ]
+   ]
+  }
+ ]
+}

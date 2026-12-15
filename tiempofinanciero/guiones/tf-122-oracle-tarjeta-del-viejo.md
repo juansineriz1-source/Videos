@@ -1,14 +1,14 @@
 # tf-122 Oracle y la tarjeta del viejo
-Tipo: noticia del día (martes 2026-12-15, informativo de las 10:00), una noticia: el balance de Oracle del lunes 14/12. Duración objetivo: 40 s (máximo 58). Estado: guion para el juez.
+Tipo: noticia del día (martes 2026-12-15, informativo de las 10:00), una noticia: el balance de Oracle del lunes 14/12. Duración objetivo: 40 s (máximo 58). Estado: guion aprobado por el juez con 2 cambios (2026-12-15).
 Voz: Piper es_AR daniela (juan 4/12).
 
 ## Texto (voz) y visuales
 | # | Voz | Visual |
 |---|---|---|
 | 1 | Oracle viene gastando en inteligencia artificial como pibe con la tarjeta del viejo. Este lunes mostró qué compró. | Gancho + clip de centro de datos |
-| 2 | Presentó su balance y ganó 2,04 dólares por acción, contra 1,89 que esperaba el mercado. | Lista Esperado US$ 1,89 / Dato US$ 2,04 (ajustado) |
+| 2 | Presentó su balance y ganó 2,04 dólares por acción, contra 1,89 que esperaba el mercado. | Lista Esperado US$ 1,89 (consenso de analistas) / Dato US$ 2,04 (ajustado) |
 | 3 | Sus ingresos subieron 38 por ciento, a 22 mil 100 millones de dólares. | Número +38 % + placa US$ 22.100 millones |
-| 4 | Y lo que más creció fue la nube para inteligencia artificial: 146 por ciento. | Número +146 % "Oracle Cloud Infrastructure" |
+| 4 | Y lo que más creció fue su nube de infraestructura: 146 por ciento. | Placa "Oracle Cloud Infrastructure +146 %" |
 | 5 | La acción, que en el año perdió cerca de la mitad, subía alrededor de 3 por ciento antes de la apertura del martes. | Línea semanal de Oracle desde fines de 2025 (Yahoo) + placa "preapertura martes 15/12" |
 | 6 | Ojo: la cuenta todavía no cierra. En el trimestre invirtió casi 31 mil millones y gastó más plata de la que generó. | Placa "Inversión US$ 30.800 M · flujo de caja libre negativo" |
 | 7 | Ya sabés: gastar con la tarjeta está bien, mientras alguien pague el resumen. | Remate + cierre de marca |
