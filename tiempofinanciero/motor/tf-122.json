@@ -215,11 +215,11 @@
      1,
      {
       "g": "num",
-      "k": "Inversión del trimestre; flujo de caja libre negativo",
-      "num": "US$ 30.800 M",
+      "k": "En el trimestre; flujo de caja libre negativo",
+      "num": "Invirtió US$ 30.800 M",
       "color": "roj",
       "en": 0.1,
-      "h": "Gastó más <i>de lo que generó</i>",
+      "h": "Invirtió más <i>de lo que generó</i>",
       "src": "Fuente: FinanceFeeds; The Bay Area Brief"
      }
     ]
