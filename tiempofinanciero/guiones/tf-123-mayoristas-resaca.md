@@ -14,7 +14,7 @@ Voz: Piper es_AR daniela (juan 4/12).
 | 7 | Ya sabés: la nafta te bajó la resaca, pero los chips siguen de fiesta. | Remate + cierre de marca |
 
 ## Caption
-Martes 15/12: el índice de precios al productor de Estados Unidos (precios mayoristas, demanda final) bajó 0,1 % en noviembre y sube 5,7 % en 12 meses. La caída vino por la energía: la nafta mayorista bajó 15,6 % en el mes. En cambio, las placas de circuitos y módulos electrónicos subieron 31,2 % y los servicios 0,5 %. Sin alimentos, energía ni márgenes de comercio, el índice subió 0,4 % en el mes (4,9 % en 12 meses).
+Martes 15/12: el índice de precios al productor de Estados Unidos (precios mayoristas, demanda final) bajó 0,1 % en noviembre y sube 5,7 % en 12 meses. La caída vino en buena parte por la energía: la nafta mayorista bajó 15,6 % en el mes. En cambio, las placas de circuitos y módulos electrónicos subieron 31,2 % en el mes y los servicios 0,5 %. Sin alimentos, energía ni márgenes de comercio, el índice subió 0,4 % en el mes (4,9 % en 12 meses).
 Fuentes: Oficina de Estadísticas Laborales de EE. UU. (BLS) y TheStreet (15/12/2026).
 Contenido educativo. No es recomendación de inversión.
 #inflacion #estadosunidos #wallstreet #economia #finanzas
