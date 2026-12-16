@@ -12,7 +12,10 @@ ARG=[("ETF Argentina (ARGT)","ARGT"),("ETF Brasil (EWZ)","EWZ"),("YPF","YPF"),("
 def get(u): return json.loads(urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=40).read())
 def serie(t):
     d=get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.request.quote(t)}?range=1mo&interval=1d")["chart"]["result"][0]
-    return [(datetime.datetime.fromtimestamp(a,datetime.timezone.utc).date(),b) for a,b in zip(d["timestamp"],d["indicators"]["quote"][0]["close"]) if b]
+    cl=list(d["indicators"]["quote"][0]["close"]); m=d.get("meta",{})
+    # Yahoo a veces deja el último cierre diario vacío: usar el precio de cierre del meta si es de ese día
+    if cl and cl[-1] is None and m.get("regularMarketPrice") and datetime.datetime.fromtimestamp(m.get("regularMarketTime",0),datetime.timezone.utc).date()==datetime.datetime.fromtimestamp(d["timestamp"][-1],datetime.timezone.utc).date(): cl[-1]=m["regularMarketPrice"]
+    return [(datetime.datetime.fromtimestamp(a,datetime.timezone.utc).date(),b) for a,b in zip(d["timestamp"],cl) if b]
 def fila(nombre,t,modo,hoy):
     try: s=serie(t)
     except Exception as e: print("FALLA",t,e); return None
