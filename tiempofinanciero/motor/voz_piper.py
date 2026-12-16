@@ -10,7 +10,7 @@ def synth(t):
     for ch in v.synthesize(t): a.append(ch.audio_int16_array)
     return np.concatenate(a)
 gap=np.zeros(int(sr*0.25),dtype=np.int16); out=[]; ws=[]; t0=0.0
-SAY={'Strategy':'Strátegui','Coinbase':'Coinbéis','Cloudflare':'Cláudfler','Networks':'Nétuorks','Berkshire':'Bérkshaier','Hathaway':'Jázaguei','Warren':'Uórren','Buffett':'Bófet','Giving':'Guíving','Pledge':'Pledch','Abel':'Éibel','Coca-Cola':'Coca-Cola','Omaha':'Ómaja','Gates':'Gueits','Melinda':'Melinda','Anthropic,':'Ánzropic,','Anthropic':'Ánzropic','Claude,':'Clod,','Claude':'Clod','Wall':'Uol','Street':'Estrit'}
+SAY={'Strategy':'Strátegui','Coinbase':'Coinbéis','Cloudflare':'Cláudfler','Networks':'Nétuorks','Berkshire':'Bérkshaier','Hathaway':'Jázaguei','Warren':'Uórren','Buffett':'Bófet','Giving':'Guíving','Pledge':'Pledch','Abel':'Éibel','Coca-Cola':'Coca-Cola','Omaha':'Ómaja','Gates':'Gueits','Melinda':'Melinda','Anthropic,':'Ánzropic,','Anthropic':'Ánzropic','Claude,':'Clod,','Claude':'Clod','Wall':'Uol','Street':'Estrit','Dow':'Dau','Jones':'Yóuns','Nvidia':'Envídia','Nasdaq':'Násdak','S&P':'Ese and Pi'}
 for r in rows:
     sr_txt=' '.join(SAY.get(w.strip('.,:;'),None) and w.replace(w.strip('.,:;'),SAY[w.strip('.,:;')]) or w for w in r.split())
     a=synth(sr_txt); x=np.abs(a.astype(np.int32)); thr=500

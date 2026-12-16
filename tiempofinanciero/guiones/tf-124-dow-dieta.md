@@ -1,15 +1,15 @@
 # tf-124 El Dow y la dieta de diciembre
-Tipo: noticia del día (miércoles 2026-12-16, informativo de las 10:00), una noticia: el martes 15/12 el Dow Jones cayó 786 puntos y borró lo ganado en 2026. Duración objetivo: 38 s (máximo 58). Estado: borrador para el juez.
+Tipo: noticia del día (miércoles 2026-12-16, informativo de las 10:00), una noticia: el martes 15/12 el Dow Jones cayó 786 puntos y borró lo ganado en 2026. Duración objetivo: 38 s (máximo 58). Estado: guion APROBADO por el juez con 3 cambios (2026-12-16).
 Voz: Piper es_AR daniela (juan 4/12).
 
 ## Texto (voz) y visuales
 | # | Voz | Visual |
 |---|---|---|
 | 1 | El Dow Jones es como la dieta: todo el año cuidándote, y en diciembre volvés al peso de enero. | Gancho + clip gimnasio / balanza |
-| 2 | Este martes cayó 786 puntos, 1,6 por ciento, y cerró en 47.714. | Número -786 + placa "martes 15/12, cierre: 47.714" |
+| 2 | El martes cayó 786 puntos, 1,6 por ciento, y cerró en 47.714. | Número -786 + placa "martes 15/12, cierre: 47.714" |
 | 3 | Quedó debajo del cierre de 2025, que fue 48.063: borró todo lo que había ganado en el año. | Lista cierre 2025 48.063 / martes 15/12 47.714 |
-| 4 | En agosto había tocado 54.349. Desde ese máximo, baja más de 12 por ciento. | Línea del Dow (cierres mensuales, fin 2025 a 15/12) |
-| 5 | ¿Qué lo empujó? Los precios mayoristas de Estados Unidos, que salieron el martes, mantienen viva la chance de que la Reserva Federal vuelva a subir la tasa en enero. | Clip Nueva York + placa "Fed: posible suba en enero" |
+| 4 | En agosto había tocado 54.349. Desde ese máximo, baja más de 12 por ciento. | Línea del Dow (cierres de fin de mes + máximo de cierre del 5/8 marcado aparte, eje desde 0) |
+| 5 | ¿Qué lo empujó? Según los informes del mercado, pesaron los precios mayoristas, que mantienen viva la chance de una suba de tasas de la Reserva Federal en enero. | Clip Nueva York + placa "Fed: posible suba en enero (según el mercado)" |
 | 6 | Y Nvidia cayó 3,6 por ciento, a 119 dólares. | Número -3,6 % + "Nvidia, US$ 119,22" |
 | 7 | El S&P 500 bajó 1,3 por ciento y el Nasdaq, 0,9. | Lista S&P -1,3 % / Nasdaq -0,9 % |
 | 8 | Ya sabés: la dieta del Dow duró hasta las fiestas. | Remate + clip mesa navideña + cierre de marca |
