@@ -1,5 +1,5 @@
 # tf-126 Riesgo país: Argentina consiguió garante
-Tipo: noticia del día (jueves 2026-12-17, informativo de las 10:00), una noticia: el miércoles 16/12 el riesgo país bajó unos 70 puntos, a 877, tras la reunión Caputo-Bessent. Duración objetivo: 40 s (máximo 58). Estado: borrador para el juez.
+Tipo: noticia del día (jueves 2026-12-17, informativo de las 10:00), una noticia: el miércoles 16/12 el riesgo país bajó unos 70 puntos, a 877, tras la reunión Caputo-Bessent. Duración objetivo: 40 s (máximo 58). Estado: guion APROBADO por el juez con 2 cambios (2026-12-17).
 Voz: Piper es_AR daniela (juan 4/12).
 
 ## Texto (voz) y visuales
@@ -7,15 +7,15 @@ Voz: Piper es_AR daniela (juan 4/12).
 |---|---|---|
 | 1 | ¿Viste cuando conseguís garante para alquilar, y el dueño se relaja? Algo así les pasó a los bonos argentinos. | Gancho + clip llaves / contrato |
 | 2 | El martes, Caputo se reunió con Scott Bessent, el secretario del Tesoro de Estados Unidos, y según la prensa, se confirmó que sigue el swap con ese país. | Clip apretón de manos + placa "Caputo-Bessent, martes 15/12" |
-| 3 | El miércoles, el riesgo país bajó unos 70 puntos, a 877: el nivel más bajo en un mes. | Número 877 + placa "-70 puntos, miércoles 16/12" |
+| 3 | El miércoles, según los informes del mercado, con el impulso de esa noticia, el riesgo país bajó unos 70 puntos, a 877: el nivel más bajo en un mes. | Número 877 + placa "-70 puntos, miércoles 16/12" |
 | 4 | El lunes había tocado 979 a media tarde. | Lista lunes 14/12 (15:40 h) 979 / miércoles 16/12 877 |
 | 5 | Los bonos en dólares subieron en promedio 2 por ciento, y hasta 4 los más largos. | Lista bonos promedio +2 % / más largos hasta +4 % |
-| 6 | Además, el Fondo Monetario habilitó un desembolso de unos 900 millones de dólares. | Número US$ 900 M + placa "FMI" |
+| 6 | Además, según la prensa, el Fondo Monetario dio el visto bueno a una revisión que abre la puerta a un desembolso de unos 900 millones de dólares. | Número US$ 900 M + placa "FMI: revisión aprobada, desembolso ~US$ 900 M (según la prensa)" |
 | 7 | Pero no todo fue fiesta: el Merval bajó 1,3 por ciento, a 88.225 puntos. | Número -1,3 % "Merval en pesos" |
 | 8 | Ya sabés: con garante, el dueño te mira distinto. Hasta que se vence el contrato. | Remate + cierre de marca |
 
 ## Caption
-Miércoles 16/12: el riesgo país de J.P. Morgan bajó unos 70 puntos, a 877 puntos básicos, su nivel más bajo en un mes, después de la reunión del martes entre el ministro Luis Caputo y el secretario del Tesoro de EE. UU., Scott Bessent, tras la que, según la prensa, se confirmó la continuidad del swap con EE. UU. Los bonos en dólares subieron en promedio 2 % y hasta 4 % los de mayor plazo. El FMI habilitó un desembolso de unos US$ 900 millones. El Merval bajó 1,3 % en pesos, a 88.225 puntos.
+Miércoles 16/12: el riesgo país de J.P. Morgan bajó unos 70 puntos, a 877 puntos básicos, su nivel más bajo en un mes. Según los informes del mercado, la baja llegó con el impulso de la reunión del martes entre el ministro Luis Caputo y el secretario del Tesoro de EE. UU., Scott Bessent, tras la que, según la prensa, se confirmó la continuidad del swap con EE. UU. Los bonos en dólares subieron en promedio 2 % y hasta 4 % los de mayor plazo. Según la prensa, el FMI dio el visto bueno a una revisión que abre la puerta a un desembolso de unos US$ 900 millones. El Merval bajó 1,3 % en pesos, a 88.225 puntos.
 Fuentes: El Día (La Plata) y Diario Neuquino (con datos de Infobae), 17/12/2026; Infobae (15/12/2026).
 Contenido educativo. No es recomendación de inversión.
 #riesgopais #bonos #merval #argentina #finanzas
