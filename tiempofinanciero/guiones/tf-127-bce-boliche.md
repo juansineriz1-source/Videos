@@ -1,5 +1,5 @@
 # tf-127 El Banco Central Europeo subió la entrada
-Tipo: noticia del día (jueves 2026-12-17, informativo de las 19:00), una noticia: el BCE subió sus tasas 0,25 puntos; la de depósito queda en 2,75 %. Duración objetivo: 35 s (máximo 58). Estado: borrador para el juez.
+Tipo: noticia del día (jueves 2026-12-17, informativo de las 19:00), una noticia: el BCE subió sus tasas 0,25 puntos; la de depósito queda en 2,75 %. Duración objetivo: 35 s (máximo 58). Estado: guion APROBADO por el juez con un ajuste (2026-12-17).
 Voz: Piper es_AR daniela (juan 4/12).
 
 ## Texto (voz) y visuales
@@ -7,13 +7,13 @@ Voz: Piper es_AR daniela (juan 4/12).
 |---|---|---|
 | 1 | El Banco Central Europeo hizo lo del boliche a fin de año: subió la entrada. | Gancho + clip boliche / luces |
 | 2 | Este jueves subió sus tres tasas clave 0,25 puntos. La de depósito quedó en 2,75 por ciento. | Número 2,75 % + placa "BCE, jueves 17/12: +0,25 puntos" |
-| 3 | ¿Por qué? Según el BCE, el golpe de la energía que empezó en marzo duró más de lo esperado, y quiere que no se contagie al resto de los precios. | Clip energía + placa "Energía: el golpe duró más" |
+| 3 | ¿Por qué? Según el BCE, el golpe de la energía que empezó en marzo de este año duró más de lo esperado, y quiere que no se contagie al resto de los precios. | Clip energía + placa "Energía: el golpe duró más" |
 | 4 | Sus técnicos ven la inflación de la zona euro en 2,3 por ciento en 2028 y en 2 por ciento recién en 2029. | Lista 2028 2,3 % / 2029 2,0 % (proyección BCE) |
 | 5 | Mientras tanto, el euro está cerca de su nivel más bajo en más de un año y medio frente al dólar: 1,07 dólares a media tarde. | Línea euro-dólar (cierres de fin de mes 2026) + placa "jueves 17/12, 15:37 h" |
 | 6 | Ya sabés: si sube la entrada, entra menos gente. Esa es la idea con la inflación. | Remate + cierre de marca |
 
 ## Caption
-Jueves 17/12: el Banco Central Europeo subió 0,25 puntos sus tres tasas clave. La tasa de depósito queda en 2,75 %, la de refinanciación en 2,90 % y la marginal en 3,15 %. Según el BCE, el golpe de la energía que empezó en marzo resultó más persistente y busca que no se traslade al resto de los precios. Sus técnicos proyectan una inflación de 2,3 % en 2028 y 2,0 % en 2029. El euro cotizaba en US$ 1,07 a las 15:37 de Buenos Aires, cerca de su nivel más bajo en más de un año y medio.
+Jueves 17/12: el Banco Central Europeo subió 0,25 puntos sus tres tasas clave. La tasa de depósito queda en 2,75 %, la de refinanciación en 2,90 % y la marginal en 3,15 %. Según el BCE, el golpe de la energía que empezó en marzo de 2026 resultó más persistente y busca que no se traslade al resto de los precios. Sus técnicos proyectan una inflación de 2,3 % en 2028 y 2,0 % en 2029. El euro cotizaba en US$ 1,07 a las 15:37 de Buenos Aires, cerca de su nivel más bajo en más de un año y medio.
 Fuentes: Banco Central Europeo (comunicado del 17/12/2026); World Today Journal; Yahoo Finance.
 Contenido educativo. No es recomendación de inversión.
 #bce #tasas #euro #inflacion #finanzas
