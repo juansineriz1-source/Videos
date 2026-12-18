@@ -1,5 +1,5 @@
 # tf-128 Wall Street volvió con el ex
-Tipo: noticia del día (viernes 2026-12-18, informativo de las 10:00), una noticia: el jueves 17/12 Wall Street tuvo su segundo mejor día del año, de la mano de los chips. Duración objetivo: 38 s (máximo 58). Estado: borrador para el juez.
+Tipo: noticia del día (viernes 2026-12-18, informativo de las 10:00), una noticia: el jueves 17/12 Wall Street tuvo su segundo mejor día del año, de la mano de los chips. Duración objetivo: 38 s (máximo 58). Estado: guion APROBADO por el juez sin cambios (2026-12-18).
 Voz: Piper es_AR daniela (juan 4/12).
 
 ## Texto (voz) y visuales
