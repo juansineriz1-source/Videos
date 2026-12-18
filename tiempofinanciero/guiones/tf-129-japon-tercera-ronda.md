@@ -1,5 +1,5 @@
 # tf-129 Japón pidió la tercera ronda
-Tipo: noticia del día (viernes 2026-12-18, informativo de las 19:00), una noticia: el Banco de Japón subió su tasa a 1,5 %, la más alta desde 1995. Duración objetivo: 35 s (máximo 58). Estado: borrador para el juez.
+Tipo: noticia del día (viernes 2026-12-18, informativo de las 19:00), una noticia: el Banco de Japón subió su tasa a 1,5 %, la más alta desde 1995. Duración objetivo: 35 s (máximo 58). Estado: guion APROBADO por el juez con un cambio (2026-12-18).
 Voz: Piper es_AR daniela (juan 4/12).
 
 ## Texto (voz) y visuales
@@ -11,7 +11,7 @@ Voz: Piper es_AR daniela (juan 4/12).
 | 4 | Y es la tercera suba de 2026: en junio la llevó a 1 por ciento, en septiembre a 1,25, y ahora a 1,5. | Lista junio 1,00 % / septiembre 1,25 % / diciembre 1,50 % |
 | 5 | Pero no fue unánime: votaron siete a favor y dos en contra, que querían esperar a ver el efecto de las subas anteriores. | Lista 7 a favor / 2 en contra |
 | 6 | El yen casi no se movió: a media tarde estaba en 161,6 por dólar. | Número 161,6 + placa "yenes por dólar, viernes 18/12, 15:37 h" |
-| 7 | Ya sabés: el que no tomaba nunca, cuando arranca, no avisa cuándo para. | Remate + cierre de marca |
+| 7 | Ya sabés: el que no tomaba nunca, cuando arranca, no avisa si va por otra. | Remate + cierre de marca |
 
 ## Caption
 Viernes 18/12: el Banco de Japón subió su tasa de referencia de 1,25 % a 1,5 %, el nivel más alto desde 1995 (unos 31 años). Fue la tercera suba de 2026 (junio a 1 %, septiembre a 1,25 %) y se votó 7 a 2: los dos que votaron en contra querían mantenerla para evaluar el efecto de las subas anteriores. Rige desde el lunes 21/12. El dólar cotizaba a 161,6 yenes a las 15:37 de Buenos Aires.
