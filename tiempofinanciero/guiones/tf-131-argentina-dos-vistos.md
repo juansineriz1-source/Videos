@@ -1,5 +1,5 @@
 # tf-131 Argentina: dos vistos seguidos
-Tipo: noticia (sábado 2026-12-19, informativo de las 19:00), una noticia: el INDEC confirmó esta semana (miércoles 16/12) que Argentina está en recesión técnica: el PBI cayó dos trimestres seguidos. El sábado 19/12 la agencia EFE lo puso como el dato del cierre de año de la región. Duración objetivo: 40 s (máximo 58). Estado: borrador para el juez.
+Tipo: noticia (sábado 2026-12-19, informativo de las 19:00), una noticia: el INDEC confirmó esta semana (miércoles 16/12) que Argentina está en recesión técnica: el PBI cayó dos trimestres seguidos. El sábado 19/12 la agencia EFE lo puso como el dato del cierre de año de la región. Duración objetivo: 40 s (máximo 58). Estado: guion APROBADO por el juez con 3 cambios aplicados (2026-12-19).
 Voz: Piper es_AR daniela (juan 4/12).
 
 ## Texto (voz) y visuales
@@ -8,9 +8,9 @@ Voz: Piper es_AR daniela (juan 4/12).
 | 1 | Que te claven el visto una vez, puede ser casualidad. Dos veces seguidas, ya tiene nombre. | Gancho + clip celular / mensaje (ilustrativo) |
 | 2 | Con la economía argentina pasa igual. El INDEC confirmó el miércoles que el PBI cayó 1,6 por ciento en el tercer trimestre. | Número -1,6 % + placa "PBI 3.er trimestre 2026 vs. 2.º, sin estacionalidad (INDEC, 16/12)" |
 | 3 | Y corrigió el segundo: no cayó 0,6, cayó 1 por ciento. | Lista 2.º trimestre: antes -0,6 % / ahora -1 % |
-| 4 | Dos trimestres seguidos en baja: eso se llama recesión técnica. | Lista trimestres: 3.º 2025 +0,9 / 4.º 2025 +0,7 / 1.º 2026 +0,7 / 2.º 2026 -1,0 / 3.º 2026 -1,6 |
-| 5 | Lo que más cayó fue la inversión: 11,3 por ciento contra un año antes. | Clip obra / fábrica + número -11,3 % |
-| 6 | En los primeros nueve meses, la economía todavía suma 1 por ciento. Y los analistas que encuesta el Banco Central esperan una suba para el cuarto trimestre. | Lista 9 meses +1 % / REM 4.º trimestre +1,5 % (expectativa) |
+| 4 | Dos trimestres seguidos en baja: eso se llama recesión técnica. | Lista trimestres: 2.º 2026 -1,0 % / 3.º 2026 -1,6 % |
+| 5 | La inversión cayó 11,3 por ciento contra un año antes. | Clip obra / fábrica + número -11,3 % |
+| 6 | En los primeros nueve meses, la economía todavía suma 1 por ciento contra el mismo período de 2025. Y los analistas que encuesta el Banco Central esperan una suba para el cuarto trimestre. | Lista 9 meses +1 % / REM 4.º trimestre +1,5 % (expectativa) |
 | 7 | Ya sabés: un visto es casualidad. Dos seguidos, ya es un dato. | Remate + cierre de marca |
 
 ## Caption
