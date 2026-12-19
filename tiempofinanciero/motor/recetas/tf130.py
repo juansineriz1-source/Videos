@@ -1,0 +1,10 @@
+PORTADA=dict(k='LA NOTICIA DEL DÍA',img='188159@3',h='Nike: <b>"el lunes arranco"</b>',sub='El cierre del viernes 18/12')
+SEGS=[
+ [A('188159@1','Nike','Te vende zapatillas <i>para correr</i>',pie='Corredora (imagen ilustrativa)'),A('120447@3','El viernes','La que salió corriendo <i>fue su acción</i>',pie='Carrera (imagen ilustrativa)')],
+ [N('-6,7 %','Nike, cierre viernes 18/12: US$ 31,75 (jueves: 34,01)',h='Nike, <i>cierre viernes 18/12</i>',color='roj',src='Fuente: Motley Fool; Yahoo Finance',w=2),Li('Viernes 18/12','Mientras <i>el mercado subía</i>',[('S&P 500','+1,5 %'),('Nike','-6,7 %',1)],w=2,src='Fuente: Motley Fool; Yahoo Finance')],
+ [L('Nike, US$: cierre 18/12/2025, cierres de fin de mes y cierre 18/12/2026','La mitad <i>que hace un año</i>',[65.63,63.71,61.81,62.18,52.82,44.36,46.23,41.05,41.71,39.06,35.4,38.67,36.27,31.75],xl=['18/12/25','','','','','','','','','','','','','18/12/26'],label='US$',src='Fuente: Yahoo Finance; Motley Fool',min=0)],
+ [A('24114@2','¿Qué pasó?','Presentó <i>resultados</i>',pie='Centro comercial (imagen ilustrativa)'),N('US$ 11.020 M','Ventas del trimestre (sep-nov 2026): -11 % interanual',h='Ventas, <i>-11 %</i>',color='roj',src='Fuente: Motley Fool; GuruFocus; llamada de resultados',w=2)],
+ [A('86656@3','En China','La caída <i>más fuerte</i>',pie='Shanghái (imagen ilustrativa)'),Li('Segundo trimestre fiscal','Todo <i>para abajo</i>',[('Gran China','-29 %',1),('Ganancia neta','-31 %')],w=2,src='Fuente: Motley Fool; GuruFocus; Yahoo Finance')],
+ [A('3171@2','Para este año','Sigue esperando <i>ventas en baja</i>',pie='Zapatillas (imagen ilustrativa)'),N('Baja','Año fiscal 2027: ventas en baja de un dígito alto (guía de Nike)',h='Según los informes, <i>eso pesó</i>',color='bl',src='Fuente: Motley Fool; GuruFocus; Tradingpedia',w=2)],
+ [A('224421@3','Ya sabés','"El lunes arranco <i>el gimnasio"</i>',pie='Despertador (imagen ilustrativa)'),A('148204@1','El mercado','Quiere ver <i>las zapatillas gastadas</i>',pie='Gimnasio (imagen ilustrativa)'),R('Zapatillas gastadas')],
+]
