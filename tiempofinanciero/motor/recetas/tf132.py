@@ -1,0 +1,11 @@
+PORTADA=dict(k='LA NOTICIA DEL DÍA',img='215500@3',h='Anthropic: <b>un mes y ya va al asado</b>',sub='El cierre del viernes 18/12')
+SEGS=[
+ [A('11632@2','Un mes de novios','Y ya te invitan <i>al asado familiar</i>',pie='Parrilla (imagen ilustrativa)'),A('215500@2','En la bolsa','Le pasa <i>a Anthropic</i>',pie='Inteligencia artificial (imagen ilustrativa)')],
+ [N('Aviso','Este contenido se arma con ayuda de Claude, la IA de Anthropic.',h='Este contenido se arma con ayuda de <i>Claude, la IA de Anthropic</i>',color='bl',w=2)],
+ [A('191304@2','El viernes','Su acción <i>subió fuerte</i>',pie='Bolsa en el celular (imagen ilustrativa)'),N('+12,8 %','Anthropic, cierre viernes 18/12: US$ 155,07 (jueves: 137,50)',h='Anthropic, <i>cierre viernes 18/12</i>',color='ver',src='Fuente: Beinsure; Yahoo Finance',w=2)],
+ [A('287988@2','Por primera vez','Vale <i>más de 2 billones</i>',pie='Mercado (imagen ilustrativa)'),N('US$ 2 billones','Más de 2 billones = más de 2 millones de millones de dólares',h='Valor de mercado, <i>por primera vez</i>',color='ver',src='Fuente: Yahoo Finance (NY Post); Beinsure',w=2)],
+ [A('204306@2','19 de noviembre','Salió a la bolsa <i>a US$ 83</i>',pie='Bolsa (imagen ilustrativa)'),L('ANT, US$: cierres diarios 19/11 a 18/12 (precio de colocación: US$ 83)','Colocación a US$ 83: <i>+86,8 %</i>',[97.17,88.91,87.64,81.91,82.79,91.88,106.45,110.76,111.78,121.04,126.0,115.68,116.8,118.47,116.2,121.64,123.21,129.22,131.4,137.5,155.07],xl=['19/11']+['']*19+['18/12'],label='US$',src='Fuente: Yahoo Finance; Beinsure',min=0,w=2)],
+ [A('191304@7','Ojo','No fue <i>en línea recta</i>',pie='Bolsa en el celular (imagen ilustrativa)'),Li('ANT, US$','A la semana, <i>abajo de 83</i>',[('Precio de colocación (19/11)','83,00'),('Cierre 24/11','81,91',1),('Cierre 18/12','155,07')],w=2,src='Fuente: Yahoo Finance; Beinsure')],
+ [A('203987@1','El lunes 21','Entra <i>al Nasdaq-100</i>',pie='Chip (imagen ilustrativa)'),N('Nasdaq-100','Las 100 mayores empresas no financieras del Nasdaq. Entra el lunes 21/12',h='Según los informes, <i>también empujó</i>',color='bl',src='Fuente: Yahoo Finance (NY Post); Beinsure',w=2)],
+ [A('1623@2','Ya sabés','Llegar rápido al asado <i>está bueno</i>',pie='Cena (imagen ilustrativa)'),R('Lo difícil es que te sigan invitando')],
+]
