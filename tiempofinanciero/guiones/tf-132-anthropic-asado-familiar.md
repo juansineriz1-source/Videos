@@ -16,7 +16,7 @@ Aviso obligatorio en el caption (menciona a Anthropic).
 | 8 | Ya sabés: llegar rápido al asado está bueno. Lo difícil es que te sigan invitando. | Remate + cierre de marca |
 
 ## Caption
-Viernes 18/12: la acción de Anthropic (ANT) subió 12,78 % a US$ 155,07 y su valor de mercado superó por primera vez los US$ 2 billones (2 millones de millones). Salió a la bolsa el 19/11/2026 a US$ 83 por acción: desde ahí sube 86,8 %, aunque el 24/11 llegó a cerrar en US$ 81,91, debajo de ese precio. Entra al Nasdaq-100 el lunes 21/12. Según los informes del mercado, la suba se apoyó en el rebote de las tecnológicas y en esa inclusión.
+Viernes 18/12: la acción de Anthropic (ANT) subió 12,78 % a US$ 155,07 y su valor de mercado superó por primera vez los US$ 2 billones (2 millones de millones). Salió a la bolsa el 19/11/2026 con un precio de colocación de US$ 83: contra ese precio sube 86,8 %, aunque el 24/11 llegó a cerrar en US$ 81,91, debajo de ese precio. Entra al Nasdaq-100 el lunes 21/12. Según los informes del mercado, la suba se apoyó en el rebote de las tecnológicas y en esa inclusión.
 Aviso: este contenido se arma con ayuda de Claude, la IA de Anthropic.
 Fuentes: Yahoo Finance (NY Post); Beinsure; precios de Yahoo Finance (18-20/12/2026).
 Contenido educativo. No es recomendación de inversión.
