@@ -1,5 +1,5 @@
 # tf-133 Wall Street se va al mediodía a buscar el pan dulce
-Tipo: noticia (domingo 2026-12-20, informativo de las 19:00), una noticia: cómo es la semana de Navidad en Wall Street, que abre el lunes 21/12. Es una semana corta y el dato fuerte es la inflación PCE del miércoles. Duración objetivo: 40 s (máximo 58). Estado: borrador para el juez.
+Tipo: noticia (domingo 2026-12-20, informativo de las 19:00), una noticia: cómo es la semana de Navidad en Wall Street, que abre el lunes 21/12. Es una semana corta y el dato fuerte es la inflación PCE del miércoles. Duración objetivo: 40 s (máximo 58). Estado: guion APROBADO por el juez sin cambios (2026-12-20).
 Voz: Piper es_AR daniela (juan 4/12).
 
 ## Texto (voz) y visuales
