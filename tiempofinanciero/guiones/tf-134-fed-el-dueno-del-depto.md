@@ -1,19 +1,19 @@
 # tf-134 La Fed, el dueño del depto
-Tipo: noticia (lunes 2026-12-21, informativo de las 10:00), una noticia: el mercado apuesta más de 80 % a que la Reserva Federal vuelve a subir la tasa el 27 de enero, después de la suba de diciembre. Duración objetivo: 38 s (máximo 58). Estado: borrador para el juez.
+Tipo: noticia (lunes 2026-12-21, informativo de las 10:00), una noticia: el mercado apuesta más de 80 % a que la Reserva Federal vuelve a subir la tasa el 27 de enero, después de la suba de diciembre. Duración objetivo: 38 s (máximo 58). Estado: guion APROBADO por el juez con 3 cambios aplicados (2026-12-21).
 Voz: Piper es_AR daniela (juan 4/12).
 
 ## Texto (voz) y visuales
 | # | Voz | Visual |
 |---|---|---|
-| 1 | Te aumentan el alquiler y, antes de que termines de pagar, el dueño ya te avisa: en enero, otra vez. Así está la Reserva Federal. | Gancho + clip llaves / departamento (ilustrativo) |
+| 1 | Te aumentan el alquiler y, antes de que termines de pagar, en el edificio ya todos apuestan a que en enero viene otro. Así está la Reserva Federal. | Gancho + clip llaves / departamento (ilustrativo) |
 | 2 | En diciembre subió su tasa 0,25 puntos, a un rango de 4 a 4,25 por ciento. | Lista "Tasa de la Fed: antes 3,75-4,00 % / ahora 4,00-4,25 %" |
 | 3 | Y el mercado ya apuesta a la próxima: según la herramienta FedWatch de CME, la probabilidad de otra suba el 27 de enero pasó de 69 por ciento a más de 80. | Lista FedWatch: 11/12 69 % / 15/12 82,7 % ; Reuters hoy: 83 % |
-| 4 | ¿Por qué? Según los informes, la inflación sigue arriba de la meta. Y la propia Fed proyecta más subas para 2027. | Placa "Fed: proyecta más subas en 2027" |
+| 4 | ¿Por qué? Según los informes, la inflación sigue arriba de la meta. Y, según los informes, las proyecciones de la propia Fed muestran más subas para 2027. | Placa "Proyecciones de la Fed: más subas en 2027 (según los informes)" |
 | 5 | Por eso el dato del miércoles, la inflación PCE de noviembre, puede mover la apuesta. | Placa "Miércoles 23/12, 10:30 h (hora argentina): PCE de noviembre" |
-| 6 | Ya sabés: cuando el dueño avisa el aumento con tanta anticipación, no es que se olvidó. Es que ya lo decidió... casi. | Remate + cierre de marca |
+| 6 | Ya sabés: que todo el edificio apueste al aumento no quiere decir que el dueño ya lo firmó. | Remate + cierre de marca |
 
 ## Caption
-La Reserva Federal de EE.UU. subió su tasa 0,25 puntos en diciembre, a un rango de 4 % a 4,25 %, y proyecta más subas para 2027. Según la herramienta FedWatch de CME, la probabilidad de otra suba el 27 de enero pasó de 69 % (11/12) a 82,7 % (15/12); Reuters la ubica hoy en 83 %. Es una apuesta del mercado, no una decisión: el miércoles 23/12 se conoce la inflación PCE de noviembre.
+La Reserva Federal de EE.UU. subió su tasa 0,25 puntos en diciembre, a un rango de 4 % a 4,25 %, y, según los informes, sus proyecciones muestran más subas para 2027. Según la herramienta FedWatch de CME, la probabilidad de otra suba el 27 de enero pasó de 69 % (11/12) a 82,7 % (15/12); Reuters la ubica hoy en 83 %. Es una apuesta del mercado, no una decisión: el miércoles 23/12 se conoce la inflación PCE de noviembre.
 Fuentes: Reuters (factbox 11/12 y nota de mercados 21/12); CME FedWatch (vía Gate News y MarketIntelLabs); Unusual Whales (11-21/12/2026).
 Contenido educativo. No es recomendación de inversión.
 #fed #tasas #inflacion #wallstreet #finanzas
