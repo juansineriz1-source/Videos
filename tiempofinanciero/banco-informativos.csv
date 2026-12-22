@@ -1,11 +1,11 @@
 orden,id,reel,caption,estado,turno_sugerido,nota
 1,tf-137,reels/reel-tf137-gemini-amigo-invisible.mp4,captions/cap-tf137.txt,aprobado,2026-12-22 10:00,lleva aviso Claude
-2,tf-138,reels/reel-tf138-strategy-changuito.mp4,captions/cap-tf138.txt,aprobado,2026-12-22 19:00,
-3,tf-141,reels/reel-tf141-tasa-delivery.mp4,captions/cap-tf141.txt,aprobado,2026-12-23 10:00,
-4,tf-145,PCE y PBI de EE.UU. (escribir 23/12 con el dato),,por escribir,2026-12-23 19:00,noticia fresca
-5,tf-144,Starship doble atrapada (escribir con el resultado del 22/12),,por escribir,2026-12-24 10:00,noticia fresca
-6,tf-143,reels/reel-tf143-bcra-chanchito.mp4,captions/cap-tf143.txt,aprobado,2026-12-24 19:00,
-7,tf-139,reels/reel-tf139-micron-diez.mp4,captions/cap-tf139.txt,aprobado,2026-12-25 10:00,
-8,tf-136,reels/reel-tf136-inflacion-fiebre.mp4,captions/cap-tf136.txt,aprobado,2026-12-25 19:00,
-9,tf-140,reels/reel-tf140-dolar-truco.mp4,captions/cap-tf140.txt,aprobado,2026-12-26 10:00,
-10,tf-142,reels/reel-tf142-oro-no-atiende.mp4,captions/cap-tf142.txt,aprobado,2026-12-26 19:00,revisar que el oro siga arriba de 3.600 el día de publicación
+2,tf-138,reels/reel-tf138-strategy-changuito.mp4,captions/cap-tf138.txt,aprobado,2026-12-23 10:00,
+3,tf-141,reels/reel-tf141-tasa-delivery.mp4,captions/cap-tf141.txt,aprobado,2026-12-24 10:00,
+4,tf-142,reels/reel-tf142-oro-no-atiende.mp4,captions/cap-tf142.txt,aprobado,2026-12-25 10:00,revisar que el oro siga arriba de 3.600 el día de publicación
+5,tf-143,reels/reel-tf143-bcra-chanchito.mp4,captions/cap-tf143.txt,aprobado,2026-12-26 10:00,
+6,tf-139,reels/reel-tf139-micron-diez.mp4,captions/cap-tf139.txt,aprobado,2026-12-27 10:00,
+7,tf-140,reels/reel-tf140-dolar-truco.mp4,captions/cap-tf140.txt,aprobado,2026-12-28 10:00,
+8,tf-136,reels/reel-tf136-inflacion-fiebre.mp4,captions/cap-tf136.txt,aprobado,2026-12-29 10:00,
+9,tf-144,Starship (no escribir por ahora),,en pausa,,plan nuevo 22/12: 1 informativo por día; no armar más hasta que juan elija rumbo
+10,tf-145,PCE y PBI de EE.UU. (no escribir por ahora),,en pausa,,idem
