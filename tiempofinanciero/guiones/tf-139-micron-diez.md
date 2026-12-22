@@ -1,5 +1,5 @@
 # tf-139 Micron sacó 10 y la retaron
-Tipo: noticia (banco de informativos, 2026-12-22), una noticia: Micron presentó ventas récord y aun así su acción cayó 6,2 % el viernes 18/12. Duración objetivo: 40 s (máximo 58). Estado: guion al juez.
+Tipo: noticia (banco de informativos, 2026-12-22), una noticia: Micron presentó ventas récord y aun así su acción cayó 6,2 % el viernes 18/12. Duración objetivo: 40 s (máximo 58). Estado: guion APROBADO por el juez con cambios aplicados (2026-12-22).
 Voz: Piper es_AR daniela (juan 4/12).
 
 ## Texto (voz) y visuales
@@ -19,7 +19,7 @@ Contenido educativo. No es recomendación de inversión.
 #micron #chips #wallstreet #acciones #finanzas
 
 ## Fuentes y datos a verificar (juez)
-- Ventas récord de US$ 63.610 millones: Chronicle (8-K), Vista (63,61 mil millones) e Investrade (63,6, contra 62,3 esperado).
+- Ventas récord de US$ 63.610 millones: Chronicle (8-K), Vista (63,61 mil millones) e Investrade (63,6, contra 62,3 esperado). "Más de lo que esperaba el mercado": Investrade (consenso 62,3) y Vista ("despite a beat on adjusted EPS and revenue"): dos fuentes.
 - Caída 6,2 %, 859,81 a 806,37: Chronicle y Yahoo (cierres 17/12 y 18/12). Vista dice "más de 10 %" (lo tomo como mínimo intradiario o error; uso el cierre que coincide en dos fuentes).
 - Cierre 15/12 de 743,26: Chronicle y Yahoo.
 - No digo la causa de la caída: solo Investrade la explica (comentarios de demanda de NAND), una sola fuente.
