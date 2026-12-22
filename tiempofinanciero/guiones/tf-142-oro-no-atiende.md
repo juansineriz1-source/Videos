@@ -1,5 +1,5 @@
 # tf-142 El oro no atendió el teléfono
-Tipo: noticia (banco de informativos, 2026-12-22), una noticia: el oro cayó casi 2 % en la semana al 18/12, su segunda baja semanal seguida. Duración objetivo: 35 s (máximo 58). Estado: guion al juez.
+Tipo: noticia (banco de informativos, 2026-12-22), una noticia: el oro cayó casi 2 % en la semana al 18/12, su segunda baja semanal seguida. Duración objetivo: 35 s (máximo 58). Estado: guion APROBADO por el juez con cambios aplicados (2026-12-22).
 Voz: Piper es_AR daniela (juan 4/12).
 
 ## Texto (voz) y visuales
@@ -8,7 +8,7 @@ Voz: Piper es_AR daniela (juan 4/12).
 | 1 | El oro es ese amigo que siempre te atiende a las tres de la mañana. Bueno: dos semanas seguidas no atendió. | Gancho + clip lingotes / teléfono (ilustrativo) |
 | 2 | El viernes 18, el contrato de oro a febrero cerró en 3.677,90 dólares la onza: 1,5 por ciento menos que el jueves. | N "3.677,90" (cierre 18/12) |
 | 3 | En la semana bajó casi 2 por ciento. Y fue la segunda semana seguida en rojo. | Lista cierres semanales: 4/12 3.783,3 / 11/12 3.743,7 / 18/12 3.677,9 |
-| 4 | Ojo: igual sigue arriba de 3.600 dólares la onza; lo que cambió es la racha. | Placa "Sigue arriba de 3.600 dólares la onza" |
+| 4 | Ojo: aun con la caída, el viernes 18 cerró arriba de 3.600 dólares la onza. Lo que cambió es la racha. | Placa "Cierre 18/12: 3.677,90 (arriba de 3.600)" |
 | 5 | Ya sabés: hasta el amigo más fiel tiene semanas en que no atiende. | Remate + cierre de marca |
 
 ## Caption
