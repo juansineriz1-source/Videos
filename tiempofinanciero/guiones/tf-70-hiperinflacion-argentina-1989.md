@@ -1,29 +1,28 @@
-# tf-70 Argentina 1989: 197 % en un solo mes
-Tipo: historia. Duración objetivo: 50 a 60 s. Estado: borrador (2026-11-15), falta revisión del juez antes de grabar.
+# tf-70 Argentina en números #1: julio de 1989, 196,6 % en un mes
+Tipo: historia argentina, formato de prueba del 22/12 (gancho en segunda persona con número, 30-45 s, cierre "Mandáselo a alguien que..."). Reescritura del guion aprobado el 15/11 con el cambio del juez en la línea del Plan Bonex. Estado: guion al juez (texto nuevo).
+Voz: Piper es_AR daniela (juan 4/12).
 
-## Texto (voz)
-| # | Voz |
-|---|---|
-| 1 | En julio de 1989, los precios en Argentina subieron 197 por ciento. No en el año: en un mes. |
-| 2 | Lo que el primero de julio costaba 100, el 31 costaba casi 300. |
-| 3 | En los supermercados remarcaban los precios varias veces por día, con la maquinita, mientras la gente hacía la compra. |
-| 4 | El que cobraba el sueldo corría a cambiarlo por dólares o a llenar el changuito. Guardar australes era perder. |
-| 5 | Hubo saqueos, y el presidente Alfonsín entregó el mando cinco meses antes de tiempo. |
-| 6 | Ese año, la inflación fue de más de 3 mil por ciento. |
-| 7 | Y no terminó ahí: en 1990 hubo otra hiperinflación, y los plazos fijos se cambiaron a la fuerza por bonos a diez años. |
-| 8 | Ya sabés de dónde viene la costumbre argentina de pensar en dólares: de haber visto desaparecer la moneda propia. |
-
-## Visuales sugeridos (estilo Matriz)
-Archivo argentino de 1989 (supermercados, remarcadoras: pedir a la compu de juan, sin marcas de agua); número grande 197 % en un mes; barras 100 a 297; línea anual que termina en 3.079 %; sello PLAN BONEX.
+## Texto (voz) y visuales
+| # | Voz | Visual |
+|---|---|---|
+| 1 | Si en julio de 1989 algo te costaba 100 australes, a fin de mes te costaba casi 300. | Gancho: N "100 → 297" + clip góndola (ilustrativo) |
+| 2 | Según el INDEC, ese mes los precios subieron 196,6 por ciento. No en el año: en un mes. | N grande "196,6 %" (julio 1989, INDEC) |
+| 3 | En el súper remarcaban varias veces por día, más rápido de lo que llegabas a la caja. Cobrabas el sueldo y corrías a cambiarlo por dólares o a llenar el changuito. | Clips súper / changuito / billetes (ilustrativos) |
+| 4 | Ese año la inflación pasó el 3.000 por ciento, y Alfonsín entregó el mando cinco meses antes de lo previsto. | Lista: julio 1989 196,6 % / año 1989 3.079 % ; placa "8/7/1989: traspaso anticipado" |
+| 5 | Y no terminó ahí: a fin de año los plazos fijos se cambiaron a la fuerza por bonos a diez años, y en 1990 hubo otra hiperinflación. | Placa "Plan Bonex (fin de 1989)" + N "95,5 %" (marzo 1990) |
+| 6 | Mandáselo a alguien que se acuerde de la maquinita de remarcar. | Cierre "Argentina en números #1" + marca |
 
 ## Caption
-Julio de 1989: la hiperinflación argentina, con precios que casi se triplicaban en un mes. Fuente: INDEC, serie histórica del IPC.
-Contenido educativo. No es recomendación de inversión. Rendimientos pasados no garantizan rendimientos futuros.
-#hiperinflacion #argentina #1989 #inflacion #economia #finanzas
+Argentina en números #1. Julio de 1989: según el INDEC, los precios subieron 196,6 % en un solo mes; lo que costaba 100 pasó a costar casi 300. En todo 1989 la inflación fue de 3.079 %. Alfonsín entregó el mando el 8/7/1989, cinco meses antes de lo previsto. A fin de 1989 llegó el Plan Bonex (plazos fijos canjeados por bonos a diez años) y en marzo de 1990, otra hiperinflación (95,5 % mensual).
+Mandáselo a alguien que se acuerde de la maquinita de remarcar.
+Fuente: INDEC, serie histórica del IPC.
+Contenido educativo. No es recomendación de inversión.
+#argentina #hiperinflacion #1989 #historia #economia #finanzas
 
 ## Datos a verificar (juez)
-- IPC de julio de 1989: 196,6 % mensual (INDEC).
+- IPC de julio de 1989: 196,6 % mensual (INDEC); 100 × 2,966 = 296,6 ("casi 300").
 - Inflación de 1989: 3.079 % (diciembre contra diciembre).
-- Traspaso anticipado: 8 de julio de 1989 (estaba previsto para el 10 de diciembre).
-- Plan Bonex: diciembre de 1989 / enero de 1990, plazos fijos canjeados por Bonex 89 a diez años.
+- Traspaso anticipado: 8 de julio de 1989 (estaba previsto para el 10 de diciembre): "cinco meses antes".
+- Plan Bonex: fin de diciembre de 1989, plazos fijos canjeados por Bonex 89 a diez años (línea corregida según el veredicto del 15/11).
 - Segundo pico: marzo de 1990, 95,5 % mensual.
+- Ya verificado por el juez el 15/11 (veredicto guiones-tf37-102.md). Lo nuevo es el gancho en segunda persona, el chiste de la caja y el cierre para compartir.
