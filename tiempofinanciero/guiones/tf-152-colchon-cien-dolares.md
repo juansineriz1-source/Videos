@@ -1,5 +1,5 @@
 # tf-152 Prueba C: 100 dólares en el colchón durante 20 años
-Tipo: semana de pruebas, formato C (bolsillo antes y hoy). Versión corta de tf-31 (cuentas revisadas el 14/11/2026: CPI-U del BLS oct-2006 201,8 y oct-2026 337,511). 30-35 s. Estado: APROBADO (juez 22/12, con "según un informe de la UADE" en placa).
+Tipo: semana de pruebas, formato C (bolsillo antes y hoy). Versión corta de tf-31 (cuentas revisadas el 14/11/2026: CPI-U del BLS oct-2006 201,8 y oct-2026 337,511). 30-35 s. Estado: APROBADO (juez 22/12).
 Voz: Piper es_AR daniela.
 
 ## Texto (voz) y visuales
