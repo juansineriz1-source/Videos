@@ -1,5 +1,5 @@
 # tf-150 Prueba A: Sigaut 1981, "el que apuesta al dólar pierde"
-Tipo: semana de pruebas, formato A (historia famosa argentina de plata). 30-40 s. Estado: guion al juez.
+Tipo: semana de pruebas, formato A (historia famosa argentina de plata). 30-40 s. Estado: guion APROBADO con cambio aplicado (2026-12-22).
 Voz: Piper es_AR daniela.
 
 ## Texto (voz) y visuales
@@ -7,8 +7,8 @@ Voz: Piper es_AR daniela.
 |---|---|---|
 | 1 | Si en abril de 1981 le hacías caso al ministro de Economía, a los pocos días el dólar te subía cerca de 30 por ciento en la cara. | N "+30 %" + clip billetes (ilustrativo) |
 | 2 | El ministro era Lorenzo Sigaut. Asumió en abril de 1981, en el gobierno de facto de Viola, y dejó una frase para la historia: el que apuesta al dólar, pierde. | Placa con la frase entre comillas; "Abril de 1981" |
-| 3 | Pocos días después llegó la devaluación: el dólar subió cerca de 30 por ciento. Y fue la primera de su gestión. | Lista: antes 100 / después 130 (ejemplo) |
-| 4 | Sigaut duró ocho meses: se fue en diciembre de 1981. Y la frase quedó como chiste entre economistas. | Línea de tiempo abril → diciembre 1981 |
+| 3 | Pocos días después llegó la devaluación. Y fue la primera de su gestión. | Lista: antes 100 / después 130 (ejemplo) |
+| 4 | Sigaut duró ocho meses: se fue en diciembre de 1981. Y la frase se sigue citando hasta hoy. | Línea de tiempo abril → diciembre 1981 |
 | 5 | Mandáselo a alguien que todavía repite que el que apuesta al dólar pierde. | Cierre + marca |
 
 ## Caption

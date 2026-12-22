@@ -1,5 +1,5 @@
 # tf-149 Prueba E: los 13 ceros que le sacamos al peso
-Tipo: semana de pruebas, formato E (mito o ranking). 30-40 s. Estado: guion al juez.
+Tipo: semana de pruebas, formato E (mito o ranking). 30-40 s. Estado: guion APROBADO (2026-12-22).
 Voz: Piper es_AR daniela.
 
 ## Texto (voz) y visuales

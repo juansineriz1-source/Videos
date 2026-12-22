@@ -1,11 +1,11 @@
 # tf-146 Prueba B: qué pasó con el dólar después de las PASO (2019 y 2023)
-Tipo: semana de pruebas, formato B ("¿Qué pasa en Argentina cuando...?"). 35-40 s. Estado: guion al juez.
+Tipo: semana de pruebas, formato B ("¿Qué pasa en Argentina cuando...?"). 35-40 s. Estado: guion APROBADO (2026-12-22).
 Voz: Piper es_AR daniela.
 
 ## Texto (voz) y visuales
 | # | Voz | Visual |
 |---|---|---|
-| 1 | Si el viernes 9 de agosto de 2019 tenías acciones argentinas, el lunes 12 te despertaste con 37,9 por ciento menos. | N "-37,9 %" (Merval en pesos, 12/8/2019) + clip pantalla de bolsa (ilustrativo) |
+| 1 | Si el viernes 9 de agosto de 2019 tenías acciones argentinas, el lunes 12 te despertaste con 37,9 por ciento menos en pesos. | N "-37,9 %" (Merval en pesos, 12/8/2019) + clip pantalla de bolsa (ilustrativo) |
 | 2 | Fue el día después de las PASO. Medido en dólares, el Merval cayó 48 por ciento: según datos de Bloomberg, la segunda mayor caída de una bolsa en un día, detrás de Sri Lanka en 1989. | Lista: Sri Lanka 1989 61,7 % / Argentina 12/8/2019 48 % |
 | 3 | Y el dólar mayorista cerró arriba de 55 pesos. | N "55" con fecha 12/8/2019 |
 | 4 | Cuatro años después, otra vez: tras las PASO de 2023, el lunes 14 de agosto el Banco Central llevó el dólar oficial a 350 pesos. Una devaluación de casi 22 por ciento en un día. | Lista: antes 287 / después 350 (14/8/2023) |

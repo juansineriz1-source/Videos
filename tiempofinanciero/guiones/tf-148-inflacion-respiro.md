@@ -1,5 +1,5 @@
 # tf-148 Prueba D: inflación de noviembre, la más baja desde mayo de 2025
-Tipo: semana de pruebas, formato D (actualidad argentina con contexto, "la última vez que pasó esto fue..."). Rehace tf-136 (datos ya aprobados) con gancho en segunda persona y cierre para compartir. 30-35 s. Estado: guion al juez.
+Tipo: semana de pruebas, formato D (actualidad argentina con contexto, "la última vez que pasó esto fue..."). Rehace tf-136 (datos ya aprobados) con gancho en segunda persona y cierre para compartir. 30-35 s. Estado: guion APROBADO con cambio aplicado (2026-12-22).
 Voz: Piper es_AR daniela.
 
 ## Texto (voz) y visuales
@@ -7,7 +7,7 @@ Voz: Piper es_AR daniela.
 |---|---|---|
 | 1 | Si cobrás en pesos, noviembre te dio un respiro: 1,5 por ciento de inflación, la más baja de 2026. Lo informó el INDEC el martes 15 de diciembre. | N "1,5 %" (noviembre 2026) + clip súper (ilustrativo) |
 | 2 | ¿La última vez que fue tan baja? Mayo de 2025, con el mismo 1,5. | Placa "La última vez: mayo de 2025 (1,5 %)" |
-| 3 | Lo que más subió fue luz, agua y gas: 3,5. Lo que menos, alimentos: 0,1. | Lista por rubro |
+| 3 | Lo que más subió fue vivienda, agua, luz y gas: 3,5. Lo que menos, alimentos: 0,1. | Lista por rubro |
 | 4 | Pero en doce meses los precios subieron 31,9 por ciento. O sea: bajó la fiebre, pero todavía no te dan el alta. | N "31,9 %" interanual |
 | 5 | Mandáselo a alguien que todavía entra al súper con miedo. | Cierre + marca |
 

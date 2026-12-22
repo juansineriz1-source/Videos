@@ -1,5 +1,5 @@
 # tf-70 Argentina en números #1: julio de 1989, 196,6 % en un mes
-Tipo: historia argentina, formato de prueba del 22/12 (gancho en segunda persona con número, 30-45 s, cierre "Mandáselo a alguien que..."). Reescritura del guion aprobado el 15/11 con el cambio del juez en la línea del Plan Bonex. Estado: guion al juez (texto nuevo).
+Tipo: historia argentina, formato de prueba del 22/12 (gancho en segunda persona con número, 30-45 s, cierre "Mandáselo a alguien que..."). Reescritura del guion aprobado el 15/11 con el cambio del juez en la línea del Plan Bonex. Estado: guion APROBADO (2026-12-22).
 Voz: Piper es_AR daniela (juan 4/12).
 
 ## Texto (voz) y visuales
