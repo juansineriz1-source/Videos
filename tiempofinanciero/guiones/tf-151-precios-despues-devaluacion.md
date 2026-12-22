@@ -1,5 +1,5 @@
 # tf-151 Prueba B: qué pasa con los precios después de una devaluación (diciembre de 2023)
-Tipo: semana de pruebas, formato B ("¿Qué pasa en Argentina cuando...?"). 30-35 s. Estado: guion al juez.
+Tipo: semana de pruebas, formato B ("¿Qué pasa en Argentina cuando...?"). 30-35 s. Estado: APROBADO (juez 22/12, con "según un informe de la UADE" en placa).
 Voz: Piper es_AR daniela.
 
 ## Texto (voz) y visuales
