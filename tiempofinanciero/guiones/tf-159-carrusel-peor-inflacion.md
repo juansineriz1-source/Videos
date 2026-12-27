@@ -1,5 +1,5 @@
 # tf-159 Ronda 2, S5 (carrusel): ¿2023 fue la peor inflación?
-Tipo: ronda 2, estrategia S5: carrusel de 6 placas (1080x1350), sin voz, estilo Matriz. Post normal (los carruseles no van como Reel de prueba). Estado: guion al juez.
+Tipo: ronda 2, estrategia S5: carrusel de 6 placas (1080x1350), sin voz, estilo Matriz. Post normal (los carruseles no van como Reel de prueba). Estado: APROBADO (juez 27/12).
 Datos: los de tf-154 (aprobado 22/12), todo diciembre contra diciembre.
 
 ## Placas

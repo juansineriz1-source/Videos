@@ -1,5 +1,5 @@
 # tf-164 Ronda 2, S5 (carrusel): los 13 ceros
-Tipo: ronda 2, estrategia S5: carrusel de 7 placas, sin voz. Post normal. Estado: guion al juez.
+Tipo: ronda 2, estrategia S5: carrusel de 7 placas, sin voz. Post normal. Estado: APROBADO (juez 27/12).
 Datos: los de tf-149 y tf-158 (aprobados).
 
 ## Placas

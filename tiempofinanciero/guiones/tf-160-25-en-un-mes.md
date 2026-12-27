@@ -1,5 +1,5 @@
 # tf-160 Ronda 2, S1 (dato único corto): diciembre de 2023
-Tipo: ronda 2, estrategia S1: 12-18 s, número fijo en el primer cuadro, remate y corte. Reel de prueba. Estado: guion al juez.
+Tipo: ronda 2, estrategia S1: 12-18 s, número fijo en el primer cuadro, remate y corte. Reel de prueba. Estado: APROBADO (juez 27/12).
 Datos: los de tf-151 (aprobado 22/12).
 Voz: Piper es_AR daniela.
 

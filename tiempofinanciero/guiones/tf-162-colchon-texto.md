@@ -1,5 +1,5 @@
 # tf-162 Ronda 2, S2 (solo texto, sin voz): 100 dólares en el colchón
-Tipo: ronda 2, estrategia S2: 12-18 s, sin voz, texto grande; audio en tendencia solo si juan lo aprueba. Reel de prueba. Estado: guion al juez.
+Tipo: ronda 2, estrategia S2: 12-18 s, sin voz, texto grande; audio en tendencia solo si juan lo aprueba. Reel de prueba. Estado: APROBADO (juez 27/12).
 Datos: los de tf-152 (aprobado 22/12).
 
 ## Pantallas (sin voz)

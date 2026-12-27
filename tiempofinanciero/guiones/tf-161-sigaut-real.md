@@ -1,5 +1,5 @@
 # tf-161 Ronda 2, S3 (primer cuadro real): "el que apuesta al dólar, pierde"
-Tipo: ronda 2, estrategia S3: abre con video real a pantalla completa (archivo de época si llega del hilo de descargas; si no, Buenos Aires hoy rotulado "imagen ilustrativa") y la frase escrita grande. ~25 s. Reel de prueba. Estado: guion al juez.
+Tipo: ronda 2, estrategia S3: abre con video real a pantalla completa (archivo de época si llega del hilo de descargas; si no, Buenos Aires hoy rotulado "imagen ilustrativa") y la frase escrita grande. ~25 s. Reel de prueba. Estado: APROBADO (juez 27/12).
 Datos: los de tf-150 (aprobado 22/12).
 Voz: Piper es_AR daniela.
 
