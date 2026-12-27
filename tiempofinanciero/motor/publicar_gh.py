@@ -7,6 +7,7 @@ a={"video":{"url":url}} if vid else {"image":{"url":url}}
 if vid and th is not None: a["video"]["metadata"]={"thumbnailOffset":th}
 i={"schedulingType":"automatic","channelId":"6af89cff62b70b94b0300c8e","text":"" if capf=="-" else open(capf).read().strip(),"assets":[a],
    "metadata":{"instagram":{"type":tipo,"shouldShareToFeed":tipo=="reel"}}}
+if os.environ.get("TRIAL"): i["metadata"]["instagram"]["trialReelGraduationStrategy"]=os.environ["TRIAL"]
 if when=="now": i["mode"]="shareNow"
 else: i.update(mode="customScheduled",dueAt=(datetime.datetime.fromisoformat(when)+datetime.timedelta(hours=3)).strftime("%Y-%m-%dT%H:%M:00.000Z"))
 q='mutation($i:CreatePostInput!){ createPost(input:$i){ __typename ... on PostActionSuccess { post { id status dueAt } } ... on MutationError { message } } }'

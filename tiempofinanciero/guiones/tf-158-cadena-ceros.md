@@ -1,5 +1,5 @@
 # tf-158 Ronda 2, S4 (cadena de peros): los 13 ceros
-Tipo: ronda 2, estrategia S4: molde "Tenías X... pero... pero... ¡Felicitaciones! Ya entendés por qué...", 30-40 s. Reel de prueba. Estado: guion al juez.
+Tipo: ronda 2, estrategia S4: molde "Tenías X... pero... pero... ¡Felicitaciones! Ya entendés por qué...", 30-40 s. Reel de prueba. Estado: APROBADO (juez 27/12).
 Datos: los de tf-149 (aprobado 22/12): 1970 dos ceros, 1983 cuatro, 1985 tres, 1992 cuatro.
 Voz: Piper es_AR daniela.
 

@@ -1,5 +1,5 @@
 # tf-155 Ronda 2, S1 (dato único corto): 196,6 % en un mes
-Tipo: ronda 2 de pruebas, estrategia S1: 12-18 s, un número enorme en el primer cuadro (estático, sin contador), remate y corte seco para que se repita. Reel de prueba. Estado: guion al juez.
+Tipo: ronda 2 de pruebas, estrategia S1: 12-18 s, un número enorme en el primer cuadro (estático, sin contador), remate y corte seco para que se repita. Reel de prueba. Estado: APROBADO (juez 27/12).
 Datos: los mismos de tf-70 (aprobado 22/12).
 Voz: Piper es_AR daniela.
 

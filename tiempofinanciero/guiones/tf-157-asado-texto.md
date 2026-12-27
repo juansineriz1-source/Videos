@@ -1,11 +1,11 @@
 # tf-157 Ronda 2, S2 (solo texto + audio en tendencia): 28 kilos de asado
-Tipo: ronda 2, estrategia S2: 12-15 s, SIN voz, texto grande en pantalla y audio en tendencia de Instagram que se elige al programar en Buffer (prueba aparte de la regla "sin música"). Reel de prueba. Estado: guion al juez.
+Tipo: ronda 2, estrategia S2: 12-15 s, SIN voz, texto grande en pantalla y audio en tendencia de Instagram que se elige al programar en Buffer (prueba aparte de la regla "sin música"). Reel de prueba. Estado: APROBADO el texto (juez 27/12); el audio en tendencia espera el ok de juan, si no sale sin audio.
 Datos: los de tf-147 (aprobado 22/12).
 
 ## Pantallas (sin voz)
 | # | Texto en pantalla | Visual |
 |---|---|---|
-| 1 | Tu billete de $ 100 en 2002: 28 kilos de asado | Primer cuadro: texto grande sobre clip parrilla (ilustrativo) |
+| 1 | Tu billete de $ 100 a principios de 2002: 28 kilos de asado | Primer cuadro: texto grande sobre clip parrilla (ilustrativo) |
 | 2 | El mismo billete en mayo de 2025: 8 gramos | Número "8 g" gigante |
 | 3 | Kilo de asado: de $ 3,50 a $ 12.000 (según un informe de la UADE) | Lista |
 | 4 | Mandáselo a alguien que todavía tiene billetes de 100 en un cajón | Remate |
