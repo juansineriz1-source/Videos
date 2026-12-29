@@ -1,11 +1,11 @@
 fecha,hora,tf,estrategia,tema,estado,buffer_id,nota
-2026-12-28,12:00,tf-155,S1,"196,6 % en un mes (julio 1989)",programado Reel de prueba,6b318cc231208f43e1b7e134,
-2026-12-28,20:00,tf-156,S3,Corralito: 250 por semana en efectivo,programado Reel de prueba,6b318d52cd21efd262c3e490,primer cuadro: video actual de Buenos Aires (sin archivo 2001)
-2026-12-29,12:00,tf-157,S2,Asado: 28 kg a 8 g (solo texto),programado,6b31e1f4ff2c8162dab1cbdb,sin audio: Buffer pide reconectar IG con Facebook Login para música (28/12)
-2026-12-29,20:00,tf-158,S4,Cadena de peros: 13 ceros,programado Reel de prueba,6b318cc3da623337d251d8a3,
+2026-12-29,16:00,tf-155,S1,"196,6 % en un mes (julio 1989)",programado,6b33873b5a6ad1030a3d2fde,el Reel de prueba del 28/12 falló (IG pide mínimo de seguidores); va como reel normal
+2026-12-30,16:00,tf-156,S3,Corralito: 250 por semana en efectivo,programado,6b33873c13c76ae06238f318,primer cuadro: video actual de Buenos Aires (sin archivo 2001); el Reel de prueba del 28/12 falló (IG pide mínimo de seguidores); va como reel normal
+2026-12-29,12:00,tf-157,S2,Asado: 28 kg a 8 g (solo texto),programado,6b33873e13c76ae06238f31a,sin audio: Buffer pide reconectar IG con Facebook Login para música (28/12); reel normal (IG no deja Reel de prueba por seguidores)
+2026-12-29,20:00,tf-158,S4,Cadena de peros: 13 ceros,programado,6b33873f13c76ae06238f31d,reel normal (IG no deja Reel de prueba por seguidores)
 2026-12-30,12:00,tf-159,S5,Carrusel: mito 2023 (6 placas),programado (post carrusel),6b318fe5da623337d252e40f,
-2026-12-30,20:00,tf-160,S1,"25,5 % en un mes (dic 2023)",programado Reel de prueba,6b318fddff2c8162da94527c,
-2026-12-31,12:00,tf-161,S3,Sigaut: el que apuesta al dólar pierde,programado Reel de prueba,6b318fde31208f43e1b8fc2c,archivo 2001 pedido a descargas
-2026-12-31,20:00,tf-162,S2,100 dólares en el colchón (solo texto),programado,6b31e1f4cd21efd262e2d0af,sin audio: Buffer pide reconectar IG con Facebook Login para música (28/12)
-2027-01-01,12:00,tf-163,S4,Cadena de peros: corralito,programado Reel de prueba,6b318fde4276e63d63bb31ef,
+2026-12-30,20:00,tf-160,S1,"25,5 % en un mes (dic 2023)",programado,6b33874013c76ae06238f324,reel normal (IG no deja Reel de prueba por seguidores)
+2026-12-31,12:00,tf-161,S3,Sigaut: el que apuesta al dólar pierde,programado,6b33874113c76ae06238f326,archivo 2001 pedido a descargas; reel normal (IG no deja Reel de prueba por seguidores)
+2026-12-31,20:00,tf-162,S2,100 dólares en el colchón (solo texto),programado,6b33874228d8733306ffa78c,sin audio: Buffer pide reconectar IG con Facebook Login para música (28/12); reel normal (IG no deja Reel de prueba por seguidores)
+2027-01-01,12:00,tf-163,S4,Cadena de peros: corralito,programado,6b33874328d8733306ffa78e,reel normal (IG no deja Reel de prueba por seguidores)
 2027-01-01,20:00,tf-164,S5,Carrusel: 13 ceros (7 placas),programado (post carrusel),6b318fe6cd21efd262c4c290,
