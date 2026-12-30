@@ -148,5 +148,5 @@ function build(c){const p=c.p,R=$('R');R.innerHTML='';AN=[];document.body.style.
   const pasa=()=>cs.whiteSpace==='nowrap'?(e.classList.contains('row')?e.scrollWidth>e.clientWidth+2:(e.style.textAlign==='center'?e.scrollWidth>e.clientWidth+2:e.offsetLeft+e.offsetWidth>1030)):(e.classList.contains('row')&&e.scrollWidth>e.clientWidth+2);
   while(pasa()&&f>22&&n++<80){f-=2;e.style.fontSize=f+'px'}});
 }
-window.render=function(t,c){const k=JSON.stringify(c.p)+c.d;if(k!==key){key=k;build(c)}if(!c.p.bg||c.p.g==='archivo')fondo(t+(c.t0||0));AN.forEach(f=>f(t))}
+window.render=function(t,c){const k=JSON.stringify(c.p)+c.d;if(k!==key){key=k;build(c)}if(!c.p.bg||c.p.g==='archivo')fondo(t+(c.t0||0));AN.forEach(f=>f(t+(c.p.ya||0)))}
 </script></body></html>
